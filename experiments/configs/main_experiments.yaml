@@ -1,0 +1,14 @@
+seeds: [42, 2024, 2025]
+datasets: [amazon_cg_or, bfrd_bengali, vispamreviews, ott_op_spam_corpus, difraud_product_reviews]
+known_fake_ratios: [0.05, 0.10, 0.20, 0.40, 1.00]
+model:
+  method_name: LLM-PDPL
+  encoder_type: transformer
+  model_name: roberta-base
+  epochs: 5
+  steps_per_epoch: 200
+  batch_size: 16
+  eval_batch_size: 32
+  max_length: 256
+  output_root: outputs/main
+  result_file: results/main_results.csv
