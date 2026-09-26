@@ -1,0 +1,110 @@
+{
+  "schema_version": 1,
+  "status": "LOCAL_RELEASE_CANDIDATE_VALIDATED_STOPPED",
+  "source_commit": "4a546c35925109ae3e9eb252cc7b1f358e2943dd",
+  "source_tree": "b176026bfee1b9fb9b69d9dc43b1a7386b3d4a45",
+  "original_tracked_files": 110,
+  "original_files_byte_identical": true,
+  "inherited_seal": "manifests/SHA256SUMS",
+  "inherited_seal_sha256": "276b767ba0be1c09ae1ebcba9f8c063241a0c15fcd75da20686dace39713444a",
+  "inherited_seal_entries_passed": 109,
+  "inherited_release_manifest_sha256": "72409d56d7fd76c7faafd92fa788d8c25f9ae890af1edb8cc5b9185b498c8bd7",
+  "provenance_file": "manifests/stage6_export_provenance.json",
+  "provenance_sha256": "8dbdb756d079720077d8bb3d643b08b2cbbe7c6d03cda2be138f8efa69d0b531",
+  "runtime": {
+    "python": "3.12",
+    "torch": "2.8.0+cpu",
+    "transformers": "4.46.3",
+    "numpy": "2.3.2",
+    "scikit_learn": "1.6.1",
+    "pandas": "2.3.3",
+    "pytest": "8.4.2"
+  },
+  "cpu_tests_passed": 62,
+  "execution_steps": [
+    {
+      "step": "imports",
+      "exit_code": 0,
+      "wall_seconds": 3.0320000000065193,
+      "log_sha256": "4c981b3782a76b28906bc883260c16ddb01ac814c34ca537550d653f01b9fa1e"
+    },
+    {
+      "step": "pytest",
+      "exit_code": 0,
+      "wall_seconds": 11.40600000001723,
+      "log_sha256": "49869be60e28d18f4cc766e783983a065c9622996a76ca77d762dc00c8232994"
+    },
+    {
+      "step": "tables",
+      "exit_code": 0,
+      "wall_seconds": 0.09399999998277053,
+      "log_sha256": "58d918a83acd4e0f0ec2faeba61585ea4371054f400ef4e4f22cf4007a710dd5"
+    },
+    {
+      "step": "figures",
+      "exit_code": 0,
+      "wall_seconds": 5.7810000000172295,
+      "log_sha256": "2334d68afa85123bf2611578de3b7c14f8dd2a09693d115e27da0348fb4e1d39"
+    },
+    {
+      "step": "source_secret_scan",
+      "exit_code": 0,
+      "wall_seconds": 0.3119999999762513,
+      "log_sha256": "27ad0b1ee06f8df13002116149f5ddf6ece80d887cfd43bee93be85ccf37217b"
+    }
+  ],
+  "table_primary_rows": 48,
+  "figure_count": 5,
+  "figure_source_value_bindings": 428,
+  "figure_binding_receipts": [
+    {
+      "file": "figure3_protocol_a_final_source_binding.json",
+      "sha256": "9013c64eec0ff516ff2857b10ee9883855115fc43a28c0a47740f7c9855d5593",
+      "bindings": 150
+    },
+    {
+      "file": "figure4_protocol_b_final_source_binding.json",
+      "sha256": "eb4851612ebc2c3d30c5d28012ca69b651a1cd5af9592020d380583f44a77294",
+      "bindings": 90
+    },
+    {
+      "file": "figure5_mining_dynamics_source_binding.json",
+      "sha256": "0e8231136ece329e2bff8526095de9b2198b4d1e907ebbfcfa26e03ea88bac83",
+      "bindings": 104
+    },
+    {
+      "file": "figure6_llm_contrasts_source_binding.json",
+      "sha256": "8e46a7304970f0b9f771598329395c35f4d707ecc5635491f38c7c9e810409b5",
+      "bindings": 36
+    },
+    {
+      "file": "figure7_metric_divergence_source_binding.json",
+      "sha256": "d3615102f1fca11ee23662d06883e9bbbee9576e4da3dcf1b4078a12b11698db",
+      "bindings": 48
+    }
+  ],
+  "table_receipt_sha256": "a2d2b5d26f9c23427f55a46ab79c19882bfe57a57abf5d002f21617158045333",
+  "scientific_changes": false,
+  "paper_metric_recomputation": false,
+  "new_aggregation": false,
+  "new_training": false,
+  "new_model_inference": false,
+  "LLM_API_calls": false,
+  "GPU_USED": false,
+  "GPU_REQUIRED": false,
+  "network_access": false,
+  "GitHub_pushed": false,
+  "publication_state": "LOCAL_ONLY_AUTHOR_WILL_PUSH",
+  "git_history_included": false,
+  "raw_data_distributed": false,
+  "weights_distributed": false,
+  "sample_level_cache_distributed": false,
+  "license": "NOT_ESTABLISHED_NO_LICENSE_ADDED",
+  "validation_artifacts": "Generated files and execution logs retained separately, outside this static candidate.",
+  "limits": [
+    "CPU synthetic tests are not full-model performance evidence.",
+    "No GPU or cross-device bitwise-equivalence claim.",
+    "Original local data and sealed provider cache remain required for exact evidence reproduction.",
+    "Inherited Stage 5.6 status remains historical evidence; no prior receipt was rewritten."
+  ]
+}

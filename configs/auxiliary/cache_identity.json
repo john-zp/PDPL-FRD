@@ -1,0 +1,7 @@
+{
+  "cache_index_sha256": "d03fb26508a2268613564610e21e9092018a55aad4026aac17aac4b56cbddd48",
+  "final_cache_seal_sha256": "c85f0c329cdb86edcd1d0da14f7ccb9fb227e7897be9a7003fa5bb79ca2ec518",
+  "final_package_seal_sha256": "3eb168d44438714e386049fc5f4a9df2b0ce451e8b02d6094524b0ea4cb5b7a3",
+  "formal_generator": "deepseek-flash",
+  "manifest_sha256": "86e57adf954dcd49a7a7d5c3e9fc240cb03ecc92bf6518d6f30f859a4d8f2253"
+}

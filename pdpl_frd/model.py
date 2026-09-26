@@ -37,11 +37,11 @@ class SimpleTextEncoder(nn.Module):
 
 
 class TransformerTextEncoder(nn.Module):
-    def __init__(self, model_name: str, freeze_encoder: bool = False):
+    def __init__(self, model_name: str, freeze_encoder: bool = False, model_revision: Optional[str] = None, local_files_only: bool = False):
         super().__init__()
         from transformers import AutoModel
 
-        self.backbone = AutoModel.from_pretrained(model_name)
+        self.backbone = AutoModel.from_pretrained(model_name, revision=model_revision, local_files_only=local_files_only)
         self.output_dim = int(self.backbone.config.hidden_size)
         if freeze_encoder:
             for p in self.backbone.parameters():
@@ -67,53 +67,8 @@ class PDPLFakeReviewModel(nn.Module):
       credibility score for preference learning is -fake_logit.
     """
 
-    def __init__(
-        self,
-        encoder_type: str,
-        hidden_dim: int = 256,
-        dropout: float = 0.1,
-        vocab_size: Optional[int] = None,
-        model_name: str = "roberta-base",
-        freeze_encoder: bool = False,
-        use_llm_features: bool = True,
-        use_disentanglement: bool = True,
-        signal_feature_dim: int = 8,
-    ):
-        super().__init__()
-        self.encoder_type = encoder_type
-        self.use_llm_features = bool(use_llm_features)
-        self.use_disentanglement = bool(use_disentanglement)
-        if encoder_type == "simple":
-            if vocab_size is None:
-                raise ValueError("vocab_size is required for simple encoder.")
-            self.encoder = SimpleTextEncoder(vocab_size=vocab_size, hidden_dim=hidden_dim, dropout=dropout)
-            base_dim = hidden_dim
-        elif encoder_type == "transformer":
-            self.encoder = TransformerTextEncoder(model_name=model_name, freeze_encoder=freeze_encoder)
-            base_dim = self.encoder.output_dim
-        else:
-            raise ValueError("encoder_type must be 'simple' or 'transformer'.")
-
-        if self.use_llm_features:
-            self.signal_projection = nn.Sequential(
-                nn.LayerNorm(signal_feature_dim),
-                nn.Linear(signal_feature_dim, hidden_dim),
-                nn.GELU(),
-                nn.Dropout(dropout),
-            )
-            base_dim = base_dim + hidden_dim
-        else:
-            self.signal_projection = None
-
-        self.semantic_learner = MLP(base_dim, hidden_dim, hidden_dim, dropout)
-        self.fake_learner = MLP(base_dim, hidden_dim, hidden_dim, dropout)
-        self.classifier = nn.Sequential(
-            nn.Dropout(dropout),
-            nn.Linear(hidden_dim, hidden_dim),
-            nn.GELU(),
-            nn.Dropout(dropout),
-            nn.Linear(hidden_dim, 1),
-        )
+    def __init__(self, *args, **kwargs):
+        raise RuntimeError("Use canonical_runtime.CanonicalModel; historical direct construction is disabled.")
 
     def encode_base(self, batch: Dict[str, torch.Tensor]) -> torch.Tensor:
         base_h = self.encoder(**{k: v for k, v in batch.items() if k in {"input_ids", "attention_mask", "token_type_ids"}})
@@ -149,3 +104,4 @@ class PDPLFakeReviewModel(nn.Module):
             "fake_h": fake_h,
             "clean_h": clean_h,
         }
+

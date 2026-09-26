@@ -1,0 +1,127 @@
+{
+  "identity": "same_backbone_shared_private_construction_by_seed_all_datasets",
+  "entries": [
+    {
+      "seed": 42,
+      "shared_path_sha256": "81de7ca12b4e2dbb76f6b783ee345da02f57344e0929e0ecc5c9cda64f234716",
+      "private_pdpl_sha256": "603512656ebe178dd2829836757ca38af9178ed728bc6f06c620a680542c9378",
+      "full_A3_model_sha256": "70b9e8149bbd05f56573aef22fc93f8a1f58e593d672d91c9be69a6b5b328437",
+      "optimizer_defaults": {
+        "amsgrad": false,
+        "betas": [
+          0.9,
+          0.999
+        ],
+        "capturable": false,
+        "decoupled_weight_decay": true,
+        "differentiable": false,
+        "eps": 1e-08,
+        "foreach": null,
+        "fused": null,
+        "lr": 2e-05,
+        "maximize": false,
+        "weight_decay": 0.01
+      },
+      "protocol": {
+        "id": "canonical_shared_private_forked_cpu_rng_v1",
+        "private_fake_seed": 42,
+        "private_rng_isolated": true,
+        "shared_construction_order": [
+          "encoder",
+          "semantic_learner",
+          "classifier"
+        ],
+        "shared_prefixes": [
+          "encoder.",
+          "semantic_learner.",
+          "classifier."
+        ],
+        "shared_seed": 42,
+        "training_rng_restored_after_construction": true
+      },
+      "source_initialization_sha256": "f00674d00925814618fa34c0f8dc7e2b9ac7129cdcf42b6b698d1488c9f6dcb1"
+    },
+    {
+      "seed": 2024,
+      "shared_path_sha256": "282d4a0bf8c4b3d6ae610ac12eb7d6aafe6b0ecf394772c524db27172236a094",
+      "private_pdpl_sha256": "d55549063037a0cec32a0f6535c0d457c286fa3cc50738237dc97617360fc622",
+      "full_A3_model_sha256": "0b0d2804aaca182215fd2fcf2f4830cbe06b7e0bce05ef6b223d2f9092695512",
+      "optimizer_defaults": {
+        "amsgrad": false,
+        "betas": [
+          0.9,
+          0.999
+        ],
+        "capturable": false,
+        "decoupled_weight_decay": true,
+        "differentiable": false,
+        "eps": 1e-08,
+        "foreach": null,
+        "fused": null,
+        "lr": 2e-05,
+        "maximize": false,
+        "weight_decay": 0.01
+      },
+      "protocol": {
+        "id": "canonical_shared_private_forked_cpu_rng_v1",
+        "private_fake_seed": 2024,
+        "private_rng_isolated": true,
+        "shared_construction_order": [
+          "encoder",
+          "semantic_learner",
+          "classifier"
+        ],
+        "shared_prefixes": [
+          "encoder.",
+          "semantic_learner.",
+          "classifier."
+        ],
+        "shared_seed": 2024,
+        "training_rng_restored_after_construction": true
+      },
+      "source_initialization_sha256": "78f57c5e24bff701acb6609f12083991936703f2aeb31e7e195a2f02df0b8d87"
+    },
+    {
+      "seed": 2025,
+      "shared_path_sha256": "04c6493557f01b482c034904d5985df11e657fcddbc62d843971a23d675b51c4",
+      "private_pdpl_sha256": "17094f8511a8046bfb72bd7123bc97e3453c7a067dd5cbe7587a8ed60e80e9e0",
+      "full_A3_model_sha256": "c739aa9fb3c1fa4ae455f904747e776cd5a67da44398dacb3941ce1838b742c3",
+      "optimizer_defaults": {
+        "amsgrad": false,
+        "betas": [
+          0.9,
+          0.999
+        ],
+        "capturable": false,
+        "decoupled_weight_decay": true,
+        "differentiable": false,
+        "eps": 1e-08,
+        "foreach": null,
+        "fused": null,
+        "lr": 2e-05,
+        "maximize": false,
+        "weight_decay": 0.01
+      },
+      "protocol": {
+        "id": "canonical_shared_private_forked_cpu_rng_v1",
+        "private_fake_seed": 2025,
+        "private_rng_isolated": true,
+        "shared_construction_order": [
+          "encoder",
+          "semantic_learner",
+          "classifier"
+        ],
+        "shared_prefixes": [
+          "encoder.",
+          "semantic_learner.",
+          "classifier."
+        ],
+        "shared_seed": 2025,
+        "training_rng_restored_after_construction": true
+      },
+      "source_initialization_sha256": "e667dad8e47e9eff731e42568cfe2575408c1594c769623a9c37de5a234f5ec1"
+    }
+  ],
+  "source_seal_sha256": "7dd908e0bf2320bc99531ee9d451d7a6b6a1c3ca6f8e0f6828d4f0ed1b756273",
+  "all_source_initialization_files_match_seal": true
+}

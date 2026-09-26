@@ -1,0 +1,1 @@
+{"review_text": <JSON-escaped exact original review string>}

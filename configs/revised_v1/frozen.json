@@ -1,0 +1,431 @@
+{
+  "common_config": {
+    "backbone": "FacebookAI/roberta-base",
+    "backbone_revision": "e2da8e2f811d1448a5b465c236feacd80ffbac7b",
+    "max_length": 256,
+    "hidden_dim": 256,
+    "dropout": 0.1,
+    "input_branch": "text_only",
+    "handcrafted_8d_features": false,
+    "optimizer": "AdamW",
+    "learning_rate": 2e-05,
+    "weight_decay": 0.01,
+    "epochs": 5,
+    "optimizer_steps_per_epoch": 200,
+    "total_optimizer_steps": 1000,
+    "pairs_per_step": 16,
+    "ce_input_rows_per_step": 32,
+    "evaluation_batch_size": 32,
+    "max_grad_norm": 1,
+    "early_stopping": false,
+    "added_scheduler": false,
+    "supervised_warmup_steps": 200,
+    "classifier_mining": false,
+    "confidence_acceptance_threshold": null,
+    "q_fusion": false,
+    "hidden_U_labels_available_to_training": false
+  },
+  "paper_spec_math": {
+    "mining_score": "mean cosine of normalized h_fake against K union Q_previous",
+    "gamma_fraction": {
+      "numerator": 3,
+      "denominator": 10
+    },
+    "candidate_count": "floor(3 * epoch * len(U) / (10 * epochs)) using integer arithmetic",
+    "candidate_fractions": [
+      0.06,
+      0.12,
+      0.18,
+      0.24,
+      0.3
+    ],
+    "tie_break": "ascending stable original row index",
+    "candidate_update": "replace, not accumulate",
+    "projection_source": "K union Q_previous",
+    "current_pairs_source": "R x (K union Q_current)",
+    "projection_xi": 3,
+    "projection_delta": 0.5,
+    "projection_feature_subsampling": false,
+    "projection_forced_retained_rank": false,
+    "projection_empty_complement": "zero_matrix",
+    "ce_supervision": "observed label >= 0 only; pseudo U stays -1",
+    "preference_beta": 1,
+    "lambda_ce": 1,
+    "lambda_pref": 1,
+    "lambda_dis": 0.05,
+    "calibration": "instantaneous PDF Eq 23-26; detached alpha",
+    "calibration_epsilon": 1e-12,
+    "gradient_norm_parameters": "classifier_head; legacy-derived reproduction convention, not specified by PDF",
+    "calibration_ema": false,
+    "calibration_alpha_clipping": false,
+    "nonfinite_action": "stop_and_report"
+  },
+  "evaluation": {
+    "positive_class": 1,
+    "checkpoint_selection": "max validation Macro-F1 at .5; earliest epoch breaks ties",
+    "restore": [
+      "selected_model",
+      "matching_projection"
+    ],
+    "metrics": [
+      "macro_f1",
+      "fake_f1",
+      "ap",
+      "rrpr"
+    ],
+    "rrpr_definition": "TN/(TN+FP)",
+    "secondary_threshold_selection": {
+      "rule_id": "validation_macro_f1_exact_breakpoints_v1",
+      "mandatory": true,
+      "policy": "validation_macro_f1",
+      "role": "mandatory_secondary",
+      "selection_split": "validation_only",
+      "scope": "line_dataset_seed_method_best_checkpoint",
+      "checkpoint": "same restored best-validation-Macro-F1-at-0.5 checkpoint",
+      "reselect_checkpoint": false,
+      "retrain": false,
+      "probability_transform": "float64 stable sigmoid of saved logits: exp(-logaddexp(0,-logit))",
+      "prediction_rule": "p_fake >= threshold",
+      "candidates": "sorted unique validation probabilities union {0.0, 0.5, nextafter(max(validation_probability), +inf)}",
+      "allow_finite_all_negative_sentinel_above_one": true,
+      "objective": "Macro-F1 with labels [0,1], zero_division=0",
+      "max_comparison": "exact rational TP/(2TP+FP+FN) + TN/(2TN+FP+FN); zero-denominator terms are 0",
+      "objective_tie_tolerance": 0,
+      "tie_break": [
+        "nearest_threshold_to_0.5",
+        "smaller_threshold"
+      ],
+      "invalid_validation_action": "stop if empty, single-class or non-finite predictions",
+      "use_test_labels_or_scores": false,
+      "freeze_before_any_test_prediction_or_metric_export": true,
+      "repeat_rule": "fit independently in each replicate; verify equal thresholds; fixed replicate_1 supplies final result",
+      "freeze_artifact": "thresholds.json",
+      "freeze_fields": [
+        "rule_id",
+        "operating_points",
+        "selected_threshold",
+        "validation_max_macro_f1",
+        "candidate_count",
+        "validation_predictions_labels_sha256",
+        "checkpoint_content_sha256",
+        "run_config_replicate_id",
+        "frozen_at"
+      ]
+    },
+    "prediction_fields": [
+      "sample_id",
+      "split",
+      "label",
+      "logit",
+      "probability",
+      "prediction_fixed_0_5",
+      "prediction_validation_macro_f1",
+      "run_id",
+      "checkpoint_content_hash"
+    ],
+    "per_seed_required": true,
+    "result_instance": "replicate_1_prespecified",
+    "test_export_prerequisites": [
+      "all_30_config_gates_passed",
+      "method_and_configs_sealed",
+      "threshold_rule_preregistered",
+      "all_selected_validation_thresholds_and_checkpoint_bindings_sealed"
+    ],
+    "combine_A_and_B": false,
+    "threshold_dependent_metrics": [
+      "macro_f1",
+      "fake_f1",
+      "rrpr"
+    ],
+    "threshold_free_metrics": [
+      "ap"
+    ],
+    "ap_definition": "sklearn_average_precision_score",
+    "ap_display_name": "Average Precision (AP)",
+    "ap_storage": "one value per selected checkpoint/split; same value for both operating points, not separate evidence",
+    "trapezoidal_PR_AUC_computed": false,
+    "historical_metric_mapping": {
+      "verified_AP_implementations_only": true,
+      "aliases": {
+        "pr_auc": "ap",
+        "pr_auc_fake": "ap"
+      },
+      "required_note": "Historical PR-AUC field was implemented as average_precision_score and is actually AP.",
+      "overwrite_historical_files": false,
+      "unknown_implementation_action": "do_not_map_without_verification"
+    },
+    "operating_points": [
+      "fixed_0_5",
+      "validation_macro_f1"
+    ],
+    "fixed_0_5": {
+      "threshold": 0.5,
+      "role": "paper_spec_historical_operating_point",
+      "mandatory": true
+    },
+    "other_threshold_analyses": "NOT_REGISTERED_NO_TEST_OR_UTILITY_THRESHOLD_SEARCH",
+    "metric_identity_fields": [
+      "experiment_revision",
+      "line",
+      "dataset",
+      "seed",
+      "method",
+      "replicate",
+      "split",
+      "operating_point",
+      "threshold",
+      "threshold_source",
+      "checkpoint_content_hash"
+    ],
+    "save_confusion_matrix_per_operating_point": true
+  },
+  "optimizer_defaults": {
+    "amsgrad": false,
+    "betas": [
+      0.9,
+      0.999
+    ],
+    "capturable": false,
+    "decoupled_weight_decay": true,
+    "differentiable": false,
+    "eps": 1e-08,
+    "foreach": null,
+    "fused": null,
+    "lr": 2e-05,
+    "maximize": false,
+    "weight_decay": 0.01
+  },
+  "revised_v1": {
+    "id": "global_step_aligned_v1",
+    "approved_method_changes": [
+      "200_step_known_label_CE_warmup",
+      "observed_R_upper_tail_eligibility_gate_with_capacity_instead_of_exact_quota"
+    ],
+    "mathematical_authority": "revised_pdpl_proposal_v1_frozen.md",
+    "warmup": {
+      "optimizer_steps": [
+        1,
+        200
+      ],
+      "steps": 200,
+      "genuine_rows_per_step": 16,
+      "fake_rows_per_step": 16,
+      "replacement": true,
+      "batch_order": "16_R_then_16_K",
+      "sampler_rng": "dedicated_numpy_RandomState(seed)_continuous_no_reset",
+      "classification_path": "encoder_then_normalized_semantic_learner_then_classifier",
+      "forwards_per_step": 1,
+      "fake_private_branch_forward": false,
+      "fake_private_branch_gradient": "None",
+      "fake_private_branch_optimizer_update": false,
+      "unlabeled_text_or_scores_access": false,
+      "projection": null,
+      "Q": "empty",
+      "loss": "observed_label_BCEWithLogits_only",
+      "preference": false,
+      "reward_calibration": false,
+      "disentanglement": false
+    },
+    "capacity_schedule": {
+      "rule_id": "original_global_optimizer_step_aligned_v1",
+      "rounds": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "completed_optimizer_steps_before_mining": [
+        200,
+        400,
+        600,
+        800
+      ],
+      "training_step_ranges": [
+        [
+          201,
+          400
+        ],
+        [
+          401,
+          600
+        ],
+        [
+          601,
+          800
+        ],
+        [
+          801,
+          1000
+        ]
+      ],
+      "original_epoch_alignment": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "rho": [
+        0.12,
+        0.18,
+        0.24,
+        0.3
+      ],
+      "rho_exact_fractions": [
+        [
+          6,
+          50
+        ],
+        [
+          9,
+          50
+        ],
+        [
+          12,
+          50
+        ],
+        [
+          15,
+          50
+        ]
+      ],
+      "capacity_formula": "(3 * (j + 1) * N) // 50",
+      "round_index_min": 1,
+      "round_index_max": 4,
+      "pool_size_source": "entire_frozen_U_not_E",
+      "fill_rule": "min(M, len(E))",
+      "underfill_allowed": true,
+      "fill_from_ineligible": false,
+      "arithmetic_examples": {
+        "amazon_cg_or": {
+          "U_count": 25854,
+          "capacities": [
+            3102,
+            4653,
+            6204,
+            7756
+          ],
+          "current_run_authorized": true
+        },
+        "bfrd_bengali": {
+          "U_count": 5780,
+          "capacities": [
+            693,
+            1040,
+            1387,
+            1734
+          ],
+          "current_run_authorized": false
+        }
+      }
+    },
+    "eligibility_gate": {
+      "alpha_gate": 0.05,
+      "alpha_numerator": 1,
+      "alpha_denominator": 20,
+      "quantile_source": "all_observed_genuine_R",
+      "quantile_method": "nearest_rank_empirical_CDF_generalized_inverse_no_interpolation",
+      "one_based_rank_formula": "(19 * n_R + 19) // 20",
+      "threshold": "R_probabilities_sorted_ascending[k - 1]",
+      "eligibility_rule": "p_fake_U >= tau",
+      "probability_transform": "float64 stable sigmoid of saved logits: exp(-logaddexp(0,-logit))",
+      "path": "current_round_P_applied_to_normalized_semantic_features_then_same_classifier",
+      "construction_order": [
+        "features_from_same_pre_round_model",
+        "P_from_K_union_previous_Q",
+        "projected_R_and_U_logits_under_same_P",
+        "tau_from_R_only",
+        "E_from_U_probability_threshold",
+        "Q_from_original_cosine_within_E"
+      ],
+      "mode": "eval_no_grad",
+      "batch_size": 32,
+      "row_order": "frozen_original_row_index_ascending",
+      "gate_state_constant_during_round": true,
+      "ranking_score": "original_mean_cosine_only",
+      "classifier_probability_ranking": false,
+      "score_fusion": false,
+      "threshold_jitter": false,
+      "drop_boundary_ties": false,
+      "hidden_truth_access": false,
+      "validation_feedback": false,
+      "guarantees_FPR_or_contamination": false,
+      "empty_E": "Q_empty_no_fallback",
+      "small_E": "select_all_E_do_not_lower_tau"
+    },
+    "joint": {
+      "steps": 800,
+      "steps_per_round": 200,
+      "model_optimizer_reset_at_201": false,
+      "optimizer": "same_continuous_AdamW",
+      "sampler": "original_GroupAwarePairSampler",
+      "pairs_per_step": 16,
+      "sampler_rng": "separate_numpy_RandomState(seed)_first_consumption_at_step_201_continuous_no_reset",
+      "forwards_order": [
+        "winners",
+        "losers",
+        "mixed_winners_then_losers"
+      ],
+      "projection_source": "K_union_previous_Q",
+      "projection_rebuild_from_current_Q": false,
+      "ranking_reference": "full_K_union_previous_Q",
+      "reference_mean_renormalization": false,
+      "candidate_update": "replace",
+      "tie_break": "ascending_stable_original_row_index",
+      "loss_math": "unchanged_paper_spec_math_except_candidate_count_and_eligibility_domain",
+      "pseudo_U_CE_target": -1,
+      "pseudo_U_CE_mask": false,
+      "empty_Q": "continue_original_joint_losses_with_R_x_K_and_previous_Q_projector",
+      "empty_R_or_K": "stop_and_report",
+      "nonfinite_action": "stop_and_report"
+    },
+    "checkpoint": {
+      "evaluation_optimizer_steps": [
+        200,
+        400,
+        600,
+        800,
+        1000
+      ],
+      "warmup_checkpoint_eligible": true,
+      "warmup_checkpoint_projection": null,
+      "training_best_restore_between_rounds": false,
+      "restore_after_step": 1000,
+      "selection": "max validation Macro-F1 at .5; earliest epoch breaks ties",
+      "restore": [
+        "selected_model",
+        "matching_projection"
+      ],
+      "report_fields": [
+        "best_global_step",
+        "evaluation_index",
+        "phase"
+      ]
+    },
+    "unchanged_fields": [
+      "backbone",
+      "initialization",
+      "optimizer_defaults",
+      "step_budget",
+      "batch_size",
+      "projection_math",
+      "joint_loss_math",
+      "reward_calibration",
+      "pseudo_CE_mask",
+      "evaluation",
+      "secondary_threshold_rule",
+      "metric_definitions",
+      "data_split",
+      "known_label_mask"
+    ]
+  },
+  "line": "B",
+  "datasets": [
+    "amazon_cg_or",
+    "bfrd_bengali"
+  ],
+  "seeds": [
+    42,
+    2024,
+    2025
+  ]
+}

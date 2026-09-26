@@ -1,0 +1,11 @@
+{
+  "source_audit_sha256": "af8aa78619dff533bdfb08fd82721015558d57b3494d15ffbef2e6f204d4b7cc",
+  "data_preparation_manifest_sha256": "e72bc0bd11109ee6fa7a214493c5446ad2be46c4031292975f5d17c8cc60308a",
+  "source_manifest_sha256": "69991a30712cb798b36f3eaaa3911d45db3707cc6f95a4247845f8baebf8a9fa",
+  "no_new_metric_or_prevalence_computation": true,
+  "language_gap": "Amazon language NOT SPECIFIED IN MANIFEST",
+  "files": {
+    "dataset_protocol_statistics.csv": "b16861f69a0223219c5a383b1f6840fe830b8fa030d21f6a3211c1036cfa11b2",
+    "protocol_observed_counts.csv": "cf2425030fa01629925399d77253d07bcc8fbcc7e862676eaf18510d47c9f623"
+  }
+}

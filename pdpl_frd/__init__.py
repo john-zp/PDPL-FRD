@@ -1,3 +1,2 @@
-"""Progressive Disentangled Preference Learning for Fake Review Detection."""
-
-__version__ = "0.1.0"
+"""PDPL paper release. Canonical methods are defaults; Legacy is historical only."""
+__version__ = "2.0.0"

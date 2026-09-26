@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pdpl-frd-paper-release"
+version = "2.0.0"
+description = "Canonical Paper-Spec PDPL and fixed review-classification evidence protocols"
+requires-python = ">=3.10"
+dynamic = ["dependencies"]
+
+[tool.setuptools.dynamic]
+dependencies = {file = ["requirements.txt"]}
+
+[tool.setuptools.packages.find]
+include = ["pdpl_frd*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests/unit", "tests/synthetic"]
+addopts = "-ra"
+

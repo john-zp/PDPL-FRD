@@ -1,0 +1,133 @@
+{
+  "source_sha256": "e72bc0bd11109ee6fa7a214493c5446ad2be46c4031292975f5d17c8cc60308a",
+  "protocol": "mixed_dedup_v1",
+  "rules": [
+    "Within each dataset: normalize Unicode NFKC, casefold and collapse whitespace; retain punctuation.",
+    "Remove every member of a normalized-text group with conflicting binary labels; remove empty normalized text.",
+    "For remaining duplicate groups retain test first, then valid, then train; lowest original source row breaks ties.",
+    "Keep original split membership and row order of retained samples. Do not use model predictions or performance.",
+    "Do not pool old and cleaned-protocol metrics. Validation/test size and train prevalence may change."
+  ],
+  "source_files": [
+    {
+      "file": "amazon_cg_or/train.csv",
+      "sha256": "c3649990e8629681667a598d6ff2553cc2a04a72afcdcf976f1d42583d58cfdf",
+      "rows": 32345
+    },
+    {
+      "file": "amazon_cg_or/valid.csv",
+      "sha256": "ea2c29850a7466b3e2a8aa1911fb281e0b5803e9c3e1f29e411960cfe2ba5e40",
+      "rows": 4043
+    },
+    {
+      "file": "amazon_cg_or/test.csv",
+      "sha256": "2e700fb1e7ce0a03bc0987e318c457ea939138e7abcde6bebe9ef7cda82a5006",
+      "rows": 4044
+    },
+    {
+      "file": "bfrd_bengali/train.csv",
+      "sha256": "0eab78048d82e77de61e7beeacfcef0ff965a51a8e278dfd9bed26fdebbc3806",
+      "rows": 7239
+    },
+    {
+      "file": "bfrd_bengali/valid.csv",
+      "sha256": "ae714b2d7a7fa29ed4fd151428380a81b974d163ad33e1c36cebf08f0be2af9b",
+      "rows": 904
+    },
+    {
+      "file": "bfrd_bengali/test.csv",
+      "sha256": "340fa3aeff3f63c341f7604b533a83f29b79b4a3ee7616aadd39a7492abeffb9",
+      "rows": 906
+    }
+  ],
+  "output_files": [
+    {
+      "file": "amazon_cg_or/train.csv",
+      "sha256": "8dfd266fc22ac477fb3946ac4e5615b52816da2fe4bc514387793a8ce3e449bd",
+      "rows": 32318
+    },
+    {
+      "file": "amazon_cg_or/valid.csv",
+      "sha256": "2d24a0843a7e2c11ca582f183751372cf046629c300d4c3f041f11ae6e42c833",
+      "rows": 4043
+    },
+    {
+      "file": "amazon_cg_or/test.csv",
+      "sha256": "e4f32393a76520d669368bcdfc121e151c990681e0161d12ed2848fe9e399e05",
+      "rows": 4044
+    },
+    {
+      "file": "bfrd_bengali/train.csv",
+      "sha256": "277c7a3f6e4a25c2cc89b9a0390b0cedf0cb18c2234931a61d6a67d56290083d",
+      "rows": 7225
+    },
+    {
+      "file": "bfrd_bengali/valid.csv",
+      "sha256": "d2b4b2ef387ad9cff5ba775a913dd66acce485603b31923dd223470547530f48",
+      "rows": 902
+    },
+    {
+      "file": "bfrd_bengali/test.csv",
+      "sha256": "d19c601f30dc0cb81694132bbba23df0211b666ab8662ab5029bcfcdc666bc37",
+      "rows": 906
+    }
+  ],
+  "split_counts": [
+    {
+      "dataset": "amazon_cg_or",
+      "split": "train",
+      "original": 32345,
+      "retained": 32318,
+      "removed": 27,
+      "genuine": 16153,
+      "fake": 16165
+    },
+    {
+      "dataset": "amazon_cg_or",
+      "split": "valid",
+      "original": 4043,
+      "retained": 4043,
+      "removed": 0,
+      "genuine": 2056,
+      "fake": 1987
+    },
+    {
+      "dataset": "amazon_cg_or",
+      "split": "test",
+      "original": 4044,
+      "retained": 4044,
+      "removed": 0,
+      "genuine": 2006,
+      "fake": 2038
+    },
+    {
+      "dataset": "bfrd_bengali",
+      "split": "train",
+      "original": 7239,
+      "retained": 7225,
+      "removed": 14,
+      "genuine": 6157,
+      "fake": 1068
+    },
+    {
+      "dataset": "bfrd_bengali",
+      "split": "valid",
+      "original": 904,
+      "retained": 902,
+      "removed": 2,
+      "genuine": 760,
+      "fake": 142
+    },
+    {
+      "dataset": "bfrd_bengali",
+      "split": "test",
+      "original": 906,
+      "retained": 906,
+      "removed": 0,
+      "genuine": 779,
+      "fake": 127
+    }
+  ],
+  "text_redistributed": false,
+  "sample_ids_redistributed": false
+}

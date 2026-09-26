@@ -1,0 +1,24 @@
+{
+  "mode": "verbatim scientific function extraction; public CLI only",
+  "files": [
+    {
+      "source_relative_path": "pdpl_frd/revision_data.py",
+      "source_sha256": "a43cd27929950e0910da64e090e58b7c28694a78991f1d5bbc8d526bb3d89bc8"
+    },
+    {
+      "source_relative_path": "scripts/audit_revision_data.py",
+      "source_sha256": "3c51c503f73309521c977f5c4eb5e39a1062cc19361ad3f7ba452fa5c0547a7b"
+    },
+    {
+      "source_relative_path": "scripts/prepare_revision_data.py",
+      "source_sha256": "15a947a5feadaa0c2fa02f1e652757ba3af22e680508e5c5b888376822a29c7d"
+    }
+  ],
+  "functions": [
+    "stable_sample_id",
+    "normalized_review_text",
+    "binary_label",
+    "prepare"
+  ],
+  "scope_change": "CLI accepts only the two currently evaluated datasets; internal default restricted identically."
+}

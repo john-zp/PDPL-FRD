@@ -1,0 +1,268 @@
+{
+  "mask_rule": "Legacy RandomState(seed) shuffle fake row indices; round fraction; sort selected indices; identical K across A and B.",
+  "B_genuine_rule": "Independent RandomState(seed) shuffle genuine row indices; round fraction; sort selected indices.",
+  "mask_membership_redistributed": false,
+  "reason": "Only identities/counts published; user preparation recreates local memberships from licensed splits.",
+  "split_entries": [
+    {
+      "file": "amazon_cg_or/train.csv",
+      "sha256": "8dfd266fc22ac477fb3946ac4e5615b52816da2fe4bc514387793a8ce3e449bd",
+      "rows": 32318
+    },
+    {
+      "file": "amazon_cg_or/valid.csv",
+      "sha256": "2d24a0843a7e2c11ca582f183751372cf046629c300d4c3f041f11ae6e42c833",
+      "rows": 4043
+    },
+    {
+      "file": "amazon_cg_or/test.csv",
+      "sha256": "e4f32393a76520d669368bcdfc121e151c990681e0161d12ed2848fe9e399e05",
+      "rows": 4044
+    },
+    {
+      "file": "bfrd_bengali/train.csv",
+      "sha256": "277c7a3f6e4a25c2cc89b9a0390b0cedf0cb18c2234931a61d6a67d56290083d",
+      "rows": 7225
+    },
+    {
+      "file": "bfrd_bengali/valid.csv",
+      "sha256": "d2b4b2ef387ad9cff5ba775a913dd66acce485603b31923dd223470547530f48",
+      "rows": 902
+    },
+    {
+      "file": "bfrd_bengali/test.csv",
+      "sha256": "d19c601f30dc0cb81694132bbba23df0211b666ab8662ab5029bcfcdc666bc37",
+      "rows": 906
+    }
+  ],
+  "masks": [
+    {
+      "dataset": "amazon_cg_or",
+      "protocol": "A",
+      "seed": 42,
+      "file_sha256": "86f6252e6506e817d0a54f9e77b4a0c8d7d8e531c0335c40d900ebf378a2b28d",
+      "mask_sha256": "7bcc6746832b913adee86c304ac5d9bcfb1640676c795607f0573f4cdc7b80bf",
+      "sample_id_order_sha256": "1db3c1bd5ee04c5d6468a7817cf86effd5dba399cfb7a8172c3c72699364cb5e",
+      "observed_labels_sha256": "3a5ce9878c218fb5ddb0a8807e7230e14c0ad734e8b831f47e4c5087f81d3f29",
+      "counts": {
+        "R": 16153,
+        "K": 3233,
+        "U": 12932
+      },
+      "source_train": {
+        "file": "amazon_cg_or/train.csv",
+        "rows": 32318,
+        "sha256": "8dfd266fc22ac477fb3946ac4e5615b52816da2fe4bc514387793a8ce3e449bd"
+      }
+    },
+    {
+      "dataset": "amazon_cg_or",
+      "protocol": "A",
+      "seed": 2024,
+      "file_sha256": "db9be61b0e5e7e744a9a662a72e890881c0d9dd7397c5b2168de3a7fc78d5e3d",
+      "mask_sha256": "7486fb06f5042b79ba6b397319f64b1908ad8fccc75d93bc51c332e30b8af68a",
+      "sample_id_order_sha256": "1db3c1bd5ee04c5d6468a7817cf86effd5dba399cfb7a8172c3c72699364cb5e",
+      "observed_labels_sha256": "f05b6386919837599fb629132876d90acb394b7ffa31fa336afe385e78c4d1b8",
+      "counts": {
+        "R": 16153,
+        "K": 3233,
+        "U": 12932
+      },
+      "source_train": {
+        "file": "amazon_cg_or/train.csv",
+        "rows": 32318,
+        "sha256": "8dfd266fc22ac477fb3946ac4e5615b52816da2fe4bc514387793a8ce3e449bd"
+      }
+    },
+    {
+      "dataset": "amazon_cg_or",
+      "protocol": "A",
+      "seed": 2025,
+      "file_sha256": "5bb7fc7986b94cf15b7b9631c2da69058867a5ece59abdc65ebd03165d2e674a",
+      "mask_sha256": "5dfc4a30de04748ecaf09c9f69531465c21c8ea132b7c1cb38a66bca211ff598",
+      "sample_id_order_sha256": "1db3c1bd5ee04c5d6468a7817cf86effd5dba399cfb7a8172c3c72699364cb5e",
+      "observed_labels_sha256": "cd060525b4e2e95e8154ecd799a62ef6beb04c18a8d2d0b67e2677c41c4d8e6c",
+      "counts": {
+        "R": 16153,
+        "K": 3233,
+        "U": 12932
+      },
+      "source_train": {
+        "file": "amazon_cg_or/train.csv",
+        "rows": 32318,
+        "sha256": "8dfd266fc22ac477fb3946ac4e5615b52816da2fe4bc514387793a8ce3e449bd"
+      }
+    },
+    {
+      "dataset": "bfrd_bengali",
+      "protocol": "A",
+      "seed": 42,
+      "file_sha256": "6cf7a07ff779c315ae95327e5c19c70861bb6ee4c2d46b7ad49bba93a539653d",
+      "mask_sha256": "34cba138d8f32b4afc169d462e2105cab43c1be9d7b2b37008ae9f1140b2c3ab",
+      "sample_id_order_sha256": "7a3a29e5255df3826121b9209b2a2accddbe9aa343f72bf0bfd2a14d89943d6a",
+      "observed_labels_sha256": "c54dd2190ee4655ab0676db9c5c4315158eee32d619df2cb61218d88e6785607",
+      "counts": {
+        "R": 6157,
+        "K": 214,
+        "U": 854
+      },
+      "source_train": {
+        "file": "bfrd_bengali/train.csv",
+        "rows": 7225,
+        "sha256": "277c7a3f6e4a25c2cc89b9a0390b0cedf0cb18c2234931a61d6a67d56290083d"
+      }
+    },
+    {
+      "dataset": "bfrd_bengali",
+      "protocol": "A",
+      "seed": 2024,
+      "file_sha256": "95358962d0e547753a6f58687b5dcdd19a6c89281c533cfba7f6a93528216757",
+      "mask_sha256": "0d6e6fbcbdbc402fcdadd471ce2d0e4db612756d59cb0618c88f54052b94c935",
+      "sample_id_order_sha256": "7a3a29e5255df3826121b9209b2a2accddbe9aa343f72bf0bfd2a14d89943d6a",
+      "observed_labels_sha256": "9adb0d7472987e3b108923fddacbb957d46f7cf61deb463e12014f5931061631",
+      "counts": {
+        "R": 6157,
+        "K": 214,
+        "U": 854
+      },
+      "source_train": {
+        "file": "bfrd_bengali/train.csv",
+        "rows": 7225,
+        "sha256": "277c7a3f6e4a25c2cc89b9a0390b0cedf0cb18c2234931a61d6a67d56290083d"
+      }
+    },
+    {
+      "dataset": "bfrd_bengali",
+      "protocol": "A",
+      "seed": 2025,
+      "file_sha256": "94a9cf1a36d507ade71c6fb1c12ccc68229a2dae2014ea303d712a2d9d3c7720",
+      "mask_sha256": "0f98584ced7c723540a65bba80f15e82c866204d474a19b2b7f47b855c68ff09",
+      "sample_id_order_sha256": "7a3a29e5255df3826121b9209b2a2accddbe9aa343f72bf0bfd2a14d89943d6a",
+      "observed_labels_sha256": "814de681d558d9f0855b742c8441f9ee0ea9fb93a43b68443ed69fc73bfefc28",
+      "counts": {
+        "R": 6157,
+        "K": 214,
+        "U": 854
+      },
+      "source_train": {
+        "file": "bfrd_bengali/train.csv",
+        "rows": 7225,
+        "sha256": "277c7a3f6e4a25c2cc89b9a0390b0cedf0cb18c2234931a61d6a67d56290083d"
+      }
+    },
+    {
+      "dataset": "amazon_cg_or",
+      "protocol": "B",
+      "seed": 42,
+      "file_sha256": "db27019d6cf221e236aadabfe94887b9ad34cb5755a33622c094c1cbb30ffa5d",
+      "mask_sha256": "04d543d3b32a9d1a9ba3ce51bab6544741da7c83d10e3698220af7444984c09c",
+      "sample_id_order_sha256": "1db3c1bd5ee04c5d6468a7817cf86effd5dba399cfb7a8172c3c72699364cb5e",
+      "observed_labels_sha256": "80c7e2299cba77fda8430886175c166edbadd87e71f0c98a3579329de35feddf",
+      "counts": {
+        "R": 3231,
+        "K": 3233,
+        "U": 25854
+      },
+      "source_train": {
+        "file": "amazon_cg_or/train.csv",
+        "rows": 32318,
+        "sha256": "8dfd266fc22ac477fb3946ac4e5615b52816da2fe4bc514387793a8ce3e449bd"
+      }
+    },
+    {
+      "dataset": "amazon_cg_or",
+      "protocol": "B",
+      "seed": 2024,
+      "file_sha256": "7f2d8a7eed2d72e36dc4edb79006732505ccc35a3c4f20c9c1b9f1b37e660c0d",
+      "mask_sha256": "9a4880cf8d0f17c825c27b6159823c5252e2924a0cd03ea8f4a6b042e8296cbe",
+      "sample_id_order_sha256": "1db3c1bd5ee04c5d6468a7817cf86effd5dba399cfb7a8172c3c72699364cb5e",
+      "observed_labels_sha256": "d4bc6c236ae90255b04f796f76ccf67eac63f3185b37cff54a109b5f81828851",
+      "counts": {
+        "R": 3231,
+        "K": 3233,
+        "U": 25854
+      },
+      "source_train": {
+        "file": "amazon_cg_or/train.csv",
+        "rows": 32318,
+        "sha256": "8dfd266fc22ac477fb3946ac4e5615b52816da2fe4bc514387793a8ce3e449bd"
+      }
+    },
+    {
+      "dataset": "amazon_cg_or",
+      "protocol": "B",
+      "seed": 2025,
+      "file_sha256": "201e9de98738783eec780700dc020f115cf42ffedb1852fdb1a11cbbfb3da2d1",
+      "mask_sha256": "e9f0585da8a976a6ab4617b7179887b1baa525dbb542e28203c12dc5dab22bbb",
+      "sample_id_order_sha256": "1db3c1bd5ee04c5d6468a7817cf86effd5dba399cfb7a8172c3c72699364cb5e",
+      "observed_labels_sha256": "0a13196b7908ae1f2a68f8cb50c26424284249d0c18ab22be74a11a1743c44fe",
+      "counts": {
+        "R": 3231,
+        "K": 3233,
+        "U": 25854
+      },
+      "source_train": {
+        "file": "amazon_cg_or/train.csv",
+        "rows": 32318,
+        "sha256": "8dfd266fc22ac477fb3946ac4e5615b52816da2fe4bc514387793a8ce3e449bd"
+      }
+    },
+    {
+      "dataset": "bfrd_bengali",
+      "protocol": "B",
+      "seed": 42,
+      "file_sha256": "cb16094305b914f42c17d2325a1c68f9a4e106ce8f8ea6ce684840cc52c80573",
+      "mask_sha256": "ac1c85f9318d293ca0ce7f1076be278a5ec9278fb69abe8f4b8263d1b6030119",
+      "sample_id_order_sha256": "7a3a29e5255df3826121b9209b2a2accddbe9aa343f72bf0bfd2a14d89943d6a",
+      "observed_labels_sha256": "2e8ced8f68b0ba2117dc30d54cf6d8d6ceff5d07fa7e6aa04acb7b9ed48cf2a0",
+      "counts": {
+        "R": 1231,
+        "K": 214,
+        "U": 5780
+      },
+      "source_train": {
+        "file": "bfrd_bengali/train.csv",
+        "rows": 7225,
+        "sha256": "277c7a3f6e4a25c2cc89b9a0390b0cedf0cb18c2234931a61d6a67d56290083d"
+      }
+    },
+    {
+      "dataset": "bfrd_bengali",
+      "protocol": "B",
+      "seed": 2024,
+      "file_sha256": "854dd58412602903f2344770048dcd600d015e0afa95ee9f2e016f9c410be278",
+      "mask_sha256": "3ba9638a01d60c6ebb8d17d5c3ded7da83a9d0b7f093cd60ba19f22fcd4347e3",
+      "sample_id_order_sha256": "7a3a29e5255df3826121b9209b2a2accddbe9aa343f72bf0bfd2a14d89943d6a",
+      "observed_labels_sha256": "20c77aae267b1fb58de173f8829a902adb77736e1506d88cbdfe1962a8a4b363",
+      "counts": {
+        "R": 1231,
+        "K": 214,
+        "U": 5780
+      },
+      "source_train": {
+        "file": "bfrd_bengali/train.csv",
+        "rows": 7225,
+        "sha256": "277c7a3f6e4a25c2cc89b9a0390b0cedf0cb18c2234931a61d6a67d56290083d"
+      }
+    },
+    {
+      "dataset": "bfrd_bengali",
+      "protocol": "B",
+      "seed": 2025,
+      "file_sha256": "9924585899d011991e3c2dd3d484d5939ecc553388cf546880378de937e5a12e",
+      "mask_sha256": "7447ed0c616d0b5d15084ae55718e4df36c92a042b64675f4cb1d9cb84748a6d",
+      "sample_id_order_sha256": "7a3a29e5255df3826121b9209b2a2accddbe9aa343f72bf0bfd2a14d89943d6a",
+      "observed_labels_sha256": "980f1cef21c33869e4801cd281337d83662528d3b6d4bc48ec9606ee5e0434ef",
+      "counts": {
+        "R": 1231,
+        "K": 214,
+        "U": 5780
+      },
+      "source_train": {
+        "file": "bfrd_bengali/train.csv",
+        "rows": 7225,
+        "sha256": "277c7a3f6e4a25c2cc89b9a0390b0cedf0cb18c2234931a61d6a67d56290083d"
+      }
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "scope": "Auxiliary scientific functions and frozen role specifications; no research text, cache values or weights distributed",
+  "sources": [
+    {
+      "research_source_identity": "llm_validation_training_r1_engineering_r2_20260922/code/auxiliary.py",
+      "research_source_sha256": "07520afc7f7837409fa470568b5d7f35c3459f85c4e4b4471ff2aac02a3e5215",
+      "release_path": "pdpl_frd/auxiliary/heads.py",
+      "release_sha256": "07520afc7f7837409fa470568b5d7f35c3459f85c4e4b4471ff2aac02a3e5215",
+      "whole_file_identical": true
+    },
+    {
+      "research_source_identity": "llm_validation_training_r1_engineering_r2_20260922/code/cue_cache.py",
+      "research_source_sha256": "f7bdf5bb024e825456d9dda6c19cc19bb8172a52bafcfe1aa7f4f7d843dcc980",
+      "release_path": "pdpl_frd/auxiliary/cue_cache.py",
+      "release_sha256": "f7bdf5bb024e825456d9dda6c19cc19bb8172a52bafcfe1aa7f4f7d843dcc980",
+      "whole_file_identical": true
+    },
+    {
+      "research_source_identity": "llm_validation_training_r1_engineering_r2_20260922/code/train_runner.py",
+      "research_source_sha256": "c3a491c725826e92d2c05c15b1df77c1c6e447d61e1978c01ddd7d768febdec4",
+      "release_path": "pdpl_frd/auxiliary/engine.py",
+      "release_sha256": "d333f99e78ffd6e37a3fef11d6d37faeadd43ca2add950ecd6867c13a85e1a69",
+      "whole_file_identical": false
+    },
+    {
+      "research_source_identity": "llm_validation_training_r1_engineering_r2_20260922/code/validation_report.py",
+      "research_source_sha256": "761b2447661323d565b2411bcc131eb2a0c722162b698bff2c99073cb8222d61",
+      "release_path": "pdpl_frd/evaluation/zero_shot.py",
+      "release_sha256": "c2d1c364ed4268357c1f8d1f61acd7a8221eb539bc14ba2feae9570ab80d4f9c",
+      "whole_file_identical": false
+    },
+    {
+      "research_source_identity": "llm_validation_training_r1_engineering_r2_20260922/code/stage_io.py",
+      "research_source_sha256": "029f55bd0ecbb6e7c83e8aeb7027f590f363b5490061c1e1aadaf96aa05fd570",
+      "release_path": "pdpl_frd/auxiliary/io.py",
+      "release_sha256": "51cf723a790f57a6ae7cd066c37bbe49becbec1cb3c44431fcf8f16d2919fb3f",
+      "whole_file_identical": false
+    },
+    {
+      "research_source_identity": "final_test_execution_r3_20260924/code/final_inference.py",
+      "research_source_sha256": "2122ba4327e20b4e3ca36227f10cf902a55943d3f7a29b3da80e9cff968f5206",
+      "release_path": "pdpl_frd/evaluation/export.py",
+      "release_sha256": "df2b95329e6e927e71e516443513aaa599accd41794d91ee7bfaa963b0d2330d",
+      "whole_file_identical": false,
+      "adaptation": "same classification dispatch; portable explicit identity-bound inputs and append-only export wrapper; no private orchestration paths"
+    }
+  ],
+  "exact_function_equivalence": [
+    {
+      "name": "build_model",
+      "AST_identical": true
+    },
+    {
+      "name": "AuxiliaryEngine",
+      "AST_identical": true
+    }
+  ],
+  "prompts": {
+    "cue": {
+      "system_sha256": "f669fee95231b69b6ba8adfd2abd151cd1b36b2d720b507b17787f16e594b9a0",
+      "schema_sha256": "d82c19bc434d1a4ff3e08882fb3eedfe11b59e24fa3605df91fbce9cd3766ff9",
+      "user_template": "compact JSON UTF-8, ensure_ascii=False, separators=(comma,colon), exact original text"
+    },
+    "zero_shot": {
+      "system_sha256": "0064fb9ef941c2747e46e3fb21c093492fee14250ddc36850e1b3f43c06f603d",
+      "schema_sha256": "14f76a2974e6c32df6822734532b5344b0e617da8b6217f404a5af6e0cb7efe6",
+      "user_template": "compact JSON UTF-8, ensure_ascii=False, separators=(comma,colon), exact original text"
+    }
+  },
+  "method_changes": false,
+  "packaging_changes": [
+    "relative imports",
+    "portable caller-supplied artifact roots",
+    "private server dispatch removed"
+  ],
+  "generator_renderer_source": {
+    "research_source_identity": "formal_llm_generation_r1_20260918/code/formal_manifest.py",
+    "sha256": "f589550bb80b439ae52940f545287880ebde7d19cff2ef9f90d7143acdb99c4c",
+    "later_flash_identity": "formal_llm_flash_generation_execution_r1_20260921/code/flash_bindings.py",
+    "difference_from_pro_renderer": "model request identity only, as approved before performance analysis"
+  },
+  "scientific_source_identity_note": "No new mathematical definitions; exported checkpoint dispatch is an adaptation rather than a byte-identical archival runner."
+}

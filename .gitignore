@@ -1,39 +1,28 @@
-﻿# Python
 __pycache__/
 *.py[cod]
-*.pyo
-*.pyd
 .pytest_cache/
-.mypy_cache/
-.ruff_cache/
-.ipynb_checkpoints/
-
-# Local environments
 .venv/
 venv/
-env/
-*.egg-info/
-
-# Experiment artifacts
+build/
+tmp/
 data/
 outputs/
-logs/
-results/
-figures/
-experiments/splits/
-
-# Large archives and checkpoints
-*.zip
-*.tar
-*.tar.gz
+cache/
+controlled/
+checkpoints/
+.env
+.env.*
+*.env
 *.pt
 *.pth
-*.ckpt
 *.bin
 *.safetensors
+*.npz
+*.pkl
+*.pickle
+*.log
+.coverage
+htmlcov/
+*.egg-info/
+dist/
 
-# OS / editor
-.DS_Store
-Thumbs.db
-.idea/
-.vscode/

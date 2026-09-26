@@ -1,0 +1,323 @@
+{
+  "data": {
+    "root": "data/revision_clean",
+    "manifest": "experiments/canonical_original_v1/data_manifest.json",
+    "datasets": [
+      "amazon_cg_or",
+      "bfrd_bengali"
+    ],
+    "preprocessing": "mixed_dedup_v1",
+    "seeds": [
+      42,
+      2024,
+      2025
+    ],
+    "observed_fake_fraction": 0.2,
+    "fake_mask_rule": "Legacy RandomState(seed) shuffle fake row indices; round fraction; sort selected indices; identical K across A and B.",
+    "B_genuine_mask_rule": "Independent RandomState(seed) shuffle genuine row indices; round fraction; sort selected indices.",
+    "test_already_viewed_in_prior_work": true
+  },
+  "lines": {
+    "A": {
+      "protocol": "A_paper_spec_asymmetric_v1",
+      "genuine_observed_fraction": 1,
+      "fake_observed_fraction": 0.2,
+      "methods": [
+        "ce_known_label_balanced",
+        "ce_replay",
+        "paper_spec_pdpl"
+      ],
+      "purpose": "Compare Paper-Spec against independent known-only supervised CE; separately compare against CE-replay as a conditional joint-mechanism control.",
+      "method_labels": {
+        "ce_known_label_balanced": "A1 CE-known-label-balanced",
+        "ce_replay": "A2 CE-replay",
+        "paper_spec_pdpl": "A3 Paper-Spec PDPL"
+      }
+    },
+    "B": {
+      "protocol": "B_paper_spec_mixed20_v1",
+      "genuine_observed_fraction": 0.2,
+      "fake_observed_fraction": 0.2,
+      "methods": [
+        "ce_known_label_balanced",
+        "paper_spec_pdpl"
+      ],
+      "purpose": "Does using truly mixed unlabeled data add value over ignoring U under the same observed labels/budget/evaluation? Separately report PDPL mining quality.",
+      "hidden_truth_diagnostics": "Offline only after the full batch training/model selection/configuration is sealed",
+      "method_labels": {
+        "ce_known_label_balanced": "B1 CE-known-label-balanced",
+        "paper_spec_pdpl": "B2 Paper-Spec PDPL"
+      }
+    }
+  },
+  "common_config": {
+    "backbone": "FacebookAI/roberta-base",
+    "backbone_revision": "e2da8e2f811d1448a5b465c236feacd80ffbac7b",
+    "max_length": 256,
+    "hidden_dim": 256,
+    "dropout": 0.1,
+    "input_branch": "text_only",
+    "handcrafted_8d_features": false,
+    "optimizer": "AdamW",
+    "learning_rate": 2e-05,
+    "weight_decay": 0.01,
+    "epochs": 5,
+    "optimizer_steps_per_epoch": 200,
+    "total_optimizer_steps": 1000,
+    "pairs_per_step": 16,
+    "ce_input_rows_per_step": 32,
+    "evaluation_batch_size": 32,
+    "max_grad_norm": 1,
+    "early_stopping": false,
+    "added_scheduler": false,
+    "supervised_warmup_steps": 0,
+    "classifier_mining": false,
+    "confidence_acceptance_threshold": null,
+    "q_fusion": false,
+    "hidden_U_labels_available_to_training": false
+  },
+  "paper_spec_math": {
+    "mining_score": "mean cosine of normalized h_fake against K union Q_previous",
+    "gamma_fraction": {
+      "numerator": 3,
+      "denominator": 10
+    },
+    "candidate_count": "floor(3 * epoch * len(U) / (10 * epochs)) using integer arithmetic",
+    "candidate_fractions": [
+      0.06,
+      0.12,
+      0.18,
+      0.24,
+      0.3
+    ],
+    "tie_break": "ascending stable original row index",
+    "candidate_update": "replace, not accumulate",
+    "projection_source": "K union Q_previous",
+    "current_pairs_source": "R x (K union Q_current)",
+    "projection_xi": 3,
+    "projection_delta": 0.5,
+    "projection_feature_subsampling": false,
+    "projection_forced_retained_rank": false,
+    "projection_empty_complement": "zero_matrix",
+    "ce_supervision": "observed label >= 0 only; pseudo U stays -1",
+    "preference_beta": 1,
+    "lambda_ce": 1,
+    "lambda_pref": 1,
+    "lambda_dis": 0.05,
+    "calibration": "instantaneous PDF Eq 23-26; detached alpha",
+    "calibration_epsilon": 1e-12,
+    "gradient_norm_parameters": "classifier_head; legacy-derived reproduction convention, not specified by PDF",
+    "calibration_ema": false,
+    "calibration_alpha_clipping": false,
+    "nonfinite_action": "stop_and_report"
+  },
+  "source_sha256": "739354bada0c42a92d830d39342d5408d463dcfc8a976d40f7ab9d2007754f9c",
+  "scope": "Scientific subobjects transcribed from Original registry; operational authorization history is not a public launch command.",
+  "evaluation": {
+    "positive_class": 1,
+    "checkpoint_selection": "max validation Macro-F1 at .5; earliest epoch breaks ties",
+    "restore": [
+      "selected_model",
+      "matching_projection"
+    ],
+    "metrics": [
+      "macro_f1",
+      "fake_f1",
+      "ap",
+      "rrpr"
+    ],
+    "rrpr_definition": "TN/(TN+FP)",
+    "secondary_threshold_selection": {
+      "rule_id": "validation_macro_f1_exact_breakpoints_v1",
+      "mandatory": true,
+      "policy": "validation_macro_f1",
+      "role": "mandatory_secondary",
+      "selection_split": "validation_only",
+      "scope": "line_dataset_seed_method_best_checkpoint",
+      "checkpoint": "same restored best-validation-Macro-F1-at-0.5 checkpoint",
+      "reselect_checkpoint": false,
+      "retrain": false,
+      "probability_transform": "float64 stable sigmoid of saved logits: exp(-logaddexp(0,-logit))",
+      "prediction_rule": "p_fake >= threshold",
+      "candidates": "sorted unique validation probabilities union {0.0, 0.5, nextafter(max(validation_probability), +inf)}",
+      "allow_finite_all_negative_sentinel_above_one": true,
+      "objective": "Macro-F1 with labels [0,1], zero_division=0",
+      "max_comparison": "exact rational TP/(2TP+FP+FN) + TN/(2TN+FP+FN); zero-denominator terms are 0",
+      "objective_tie_tolerance": 0,
+      "tie_break": [
+        "nearest_threshold_to_0.5",
+        "smaller_threshold"
+      ],
+      "invalid_validation_action": "stop if empty, single-class or non-finite predictions",
+      "use_test_labels_or_scores": false,
+      "freeze_before_any_test_prediction_or_metric_export": true,
+      "repeat_rule": "fit independently in each replicate; verify equal thresholds; fixed replicate_1 supplies final result",
+      "freeze_artifact": "thresholds.json",
+      "freeze_fields": [
+        "rule_id",
+        "operating_points",
+        "selected_threshold",
+        "validation_max_macro_f1",
+        "candidate_count",
+        "validation_predictions_labels_sha256",
+        "checkpoint_content_sha256",
+        "run_config_replicate_id",
+        "frozen_at"
+      ]
+    },
+    "prediction_fields": [
+      "sample_id",
+      "split",
+      "label",
+      "logit",
+      "probability",
+      "prediction_fixed_0_5",
+      "prediction_validation_macro_f1",
+      "run_id",
+      "checkpoint_content_hash"
+    ],
+    "per_seed_required": true,
+    "result_instance": "replicate_1_prespecified",
+    "test_export_prerequisites": [
+      "all_30_config_gates_passed",
+      "method_and_configs_sealed",
+      "threshold_rule_preregistered",
+      "all_selected_validation_thresholds_and_checkpoint_bindings_sealed"
+    ],
+    "combine_A_and_B": false,
+    "threshold_dependent_metrics": [
+      "macro_f1",
+      "fake_f1",
+      "rrpr"
+    ],
+    "threshold_free_metrics": [
+      "ap"
+    ],
+    "ap_definition": "sklearn_average_precision_score",
+    "ap_display_name": "Average Precision (AP)",
+    "ap_storage": "one value per selected checkpoint/split; same value for both operating points, not separate evidence",
+    "trapezoidal_PR_AUC_computed": false,
+    "historical_metric_mapping": {
+      "verified_AP_implementations_only": true,
+      "aliases": {
+        "pr_auc": "ap",
+        "pr_auc_fake": "ap"
+      },
+      "required_note": "Historical PR-AUC field was implemented as average_precision_score and is actually AP.",
+      "overwrite_historical_files": false,
+      "unknown_implementation_action": "do_not_map_without_verification"
+    },
+    "operating_points": [
+      "fixed_0_5",
+      "validation_macro_f1"
+    ],
+    "fixed_0_5": {
+      "threshold": 0.5,
+      "role": "paper_spec_historical_operating_point",
+      "mandatory": true
+    },
+    "other_threshold_analyses": "NOT_REGISTERED_NO_TEST_OR_UTILITY_THRESHOLD_SEARCH",
+    "metric_identity_fields": [
+      "experiment_revision",
+      "line",
+      "dataset",
+      "seed",
+      "method",
+      "replicate",
+      "split",
+      "operating_point",
+      "threshold",
+      "threshold_source",
+      "checkpoint_content_hash"
+    ],
+    "save_confusion_matrix_per_operating_point": true
+  },
+  "ce_replay": {
+    "source": "same dataset/seed/A3 replicate_i on-disk sealed trajectory for A2 replicate_i only; both A3 repeats must pass their gate before any future A2 run",
+    "exact_replay": [
+      "ordered_winner_ids",
+      "ordered_loser_ids",
+      "input_order",
+      "observed_targets",
+      "ce_mask"
+    ],
+    "resampling": false,
+    "pseudo_ce_target_assignment": false,
+    "same": [
+      "input_branch",
+      "shared_encoder_semantic_classifier_initial_state",
+      "optimizer_settings",
+      "step_budget",
+      "evaluation"
+    ],
+    "projection": false,
+    "preference": false,
+    "calibration": false,
+    "disentanglement_loss": false,
+    "objective": "known_label_CE_only",
+    "cross_method_dropout_mask_equality_claimed": false,
+    "equal_FLOPs_claimed": false,
+    "standalone_independent_supervised_CE_claimed": false,
+    "replay_trace_hash_status": "PENDING_PAPER_SPEC_GATE",
+    "purpose": "Mechanism control only: joint projection/preference/RC and frozen disentanglement contribution conditional on PDPL-derived exposure; not a substitute for independent supervised CE.",
+    "independent_baseline_substitute_allowed": false,
+    "cross_replicate_source_selection_allowed": false
+  },
+  "ce_known_label_balanced": {
+    "name": "CE-known-label-balanced",
+    "lines": [
+      "A",
+      "B"
+    ],
+    "independent_supervised_baseline": true,
+    "runtime_training_input": "prebuilt_frozen_observed_R_union_K_view_only",
+    "unlabeled_data_access": false,
+    "PDPL_candidate_or_trace_access": false,
+    "PDPL_trained_weights_access": false,
+    "load_full_training_then_filter": false,
+    "preparation_boundary": "A separate frozen label-view preparation step supplies known-only views and precomputed split provenance hashes; baseline runtime does not open U records.",
+    "sampler": "class_balanced_uniform_with_replacement",
+    "group_aware": false,
+    "genuine_rows_per_step": 16,
+    "fake_rows_per_step": 16,
+    "batch_size": 32,
+    "pool_order": "frozen_original_row_order",
+    "batch_order": "all_16_R_then_all_16_K",
+    "sampler_rng": "dedicated_numpy_RandomState(seed)",
+    "reset_sampler_each_epoch": false,
+    "objective": "mean_CE_over_all_32_observed_labels",
+    "class_loss_weights": null,
+    "classification_path": "same text-only RoBERTa, semantic head and classifier parameter structure/initialization; fake branch unused by CE",
+    "projection": false,
+    "preference": false,
+    "calibration": false,
+    "disentanglement_loss": false,
+    "matched": [
+      "backbone_revision",
+      "input_branch",
+      "shared_encoder_semantic_classifier_structure",
+      "initialization_protocol",
+      "same_line_known_label_mask",
+      "1000_optimizer_updates",
+      "32_input_rows_per_step",
+      "optimizer_settings",
+      "checkpoint_selection",
+      "evaluation_pipeline"
+    ],
+    "not_claimed_matched": [
+      "PDPL_sampling_trajectory",
+      "effective_CE_supervised_row_count",
+      "FLOPs",
+      "wall_clock_time"
+    ],
+    "required_exposure_audit": [
+      "ordered_sample_ids",
+      "duplicate_counts",
+      "known_rows",
+      "pseudo_rows",
+      "total_input_rows",
+      "CE_unmasked_rows"
+    ],
+    "depends_on_PDPL_run": false
+  }
+}
