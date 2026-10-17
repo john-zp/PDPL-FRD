@@ -1,0 +1,35 @@
+{
+  "calibration": "instantaneous PDF Eq 23-26; detached alpha",
+  "calibration_alpha_clipping": false,
+  "calibration_ema": false,
+  "calibration_epsilon": 1e-12,
+  "candidate_count": "floor(3 * epoch * len(U) / (10 * epochs)) using integer arithmetic",
+  "candidate_fractions": [
+    0.06,
+    0.12,
+    0.18,
+    0.24,
+    0.3
+  ],
+  "candidate_update": "replace, not accumulate",
+  "ce_supervision": "observed label >= 0 only; pseudo U stays -1",
+  "current_pairs_source": "R x (K union Q_current)",
+  "gamma_fraction": {
+    "denominator": 10,
+    "numerator": 3
+  },
+  "gradient_norm_parameters": "classifier_head; legacy-derived reproduction convention, not specified by PDF",
+  "lambda_ce": 1,
+  "lambda_dis": 0.05,
+  "lambda_pref": 1,
+  "mining_score": "mean cosine of normalized h_fake against K union Q_previous",
+  "nonfinite_action": "stop_and_report",
+  "preference_beta": 1,
+  "projection_delta": 0.5,
+  "projection_empty_complement": "zero_matrix",
+  "projection_feature_subsampling": false,
+  "projection_forced_retained_rank": false,
+  "projection_source": "K union Q_previous",
+  "projection_xi": 3,
+  "tie_break": "ascending stable original row index"
+}

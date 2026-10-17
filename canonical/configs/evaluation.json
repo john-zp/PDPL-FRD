@@ -1,0 +1,119 @@
+{
+  "positive_class": 1,
+  "checkpoint_selection": "max validation Macro-F1 at .5; earliest epoch breaks ties",
+  "restore": [
+    "selected_model",
+    "matching_projection"
+  ],
+  "metrics": [
+    "macro_f1",
+    "fake_f1",
+    "ap",
+    "rrpr"
+  ],
+  "rrpr_definition": "TN/(TN+FP)",
+  "secondary_threshold_selection": {
+    "rule_id": "validation_macro_f1_exact_breakpoints_v1",
+    "mandatory": true,
+    "policy": "validation_macro_f1",
+    "role": "mandatory_secondary",
+    "selection_split": "validation_only",
+    "scope": "line_dataset_seed_method_best_checkpoint",
+    "checkpoint": "same restored best-validation-Macro-F1-at-0.5 checkpoint",
+    "reselect_checkpoint": false,
+    "retrain": false,
+    "probability_transform": "float64 stable sigmoid of saved logits: exp(-logaddexp(0,-logit))",
+    "prediction_rule": "p_fake >= threshold",
+    "candidates": "sorted unique validation probabilities union {0.0, 0.5, nextafter(max(validation_probability), +inf)}",
+    "allow_finite_all_negative_sentinel_above_one": true,
+    "objective": "Macro-F1 with labels [0,1], zero_division=0",
+    "max_comparison": "exact rational TP/(2TP+FP+FN) + TN/(2TN+FP+FN); zero-denominator terms are 0",
+    "objective_tie_tolerance": 0,
+    "tie_break": [
+      "nearest_threshold_to_0.5",
+      "smaller_threshold"
+    ],
+    "invalid_validation_action": "stop if empty, single-class or non-finite predictions",
+    "use_test_labels_or_scores": false,
+    "freeze_before_any_test_prediction_or_metric_export": true,
+    "repeat_rule": "fit independently in each replicate; verify equal thresholds; fixed replicate_1 supplies final result",
+    "freeze_artifact": "thresholds.json",
+    "freeze_fields": [
+      "rule_id",
+      "operating_points",
+      "selected_threshold",
+      "validation_max_macro_f1",
+      "candidate_count",
+      "validation_predictions_labels_sha256",
+      "checkpoint_content_sha256",
+      "run_config_replicate_id",
+      "frozen_at"
+    ]
+  },
+  "prediction_fields": [
+    "sample_id",
+    "split",
+    "label",
+    "logit",
+    "probability",
+    "prediction_fixed_0_5",
+    "prediction_validation_macro_f1",
+    "run_id",
+    "checkpoint_content_hash"
+  ],
+  "per_seed_required": true,
+  "result_instance": "replicate_1_prespecified",
+  "test_export_prerequisites": [
+    "all_30_config_gates_passed",
+    "method_and_configs_sealed",
+    "threshold_rule_preregistered",
+    "all_selected_validation_thresholds_and_checkpoint_bindings_sealed"
+  ],
+  "combine_A_and_B": false,
+  "threshold_dependent_metrics": [
+    "macro_f1",
+    "fake_f1",
+    "rrpr"
+  ],
+  "threshold_free_metrics": [
+    "ap"
+  ],
+  "ap_definition": "sklearn_average_precision_score",
+  "ap_display_name": "Average Precision (AP)",
+  "ap_storage": "one value per selected checkpoint/split; same value for both operating points, not separate evidence",
+  "trapezoidal_PR_AUC_computed": false,
+  "historical_metric_mapping": {
+    "verified_AP_implementations_only": true,
+    "aliases": {
+      "pr_auc": "ap",
+      "pr_auc_fake": "ap"
+    },
+    "required_note": "Historical PR-AUC field was implemented as average_precision_score and is actually AP.",
+    "overwrite_historical_files": false,
+    "unknown_implementation_action": "do_not_map_without_verification"
+  },
+  "operating_points": [
+    "fixed_0_5",
+    "validation_macro_f1"
+  ],
+  "fixed_0_5": {
+    "threshold": 0.5,
+    "role": "paper_spec_historical_operating_point",
+    "mandatory": true
+  },
+  "other_threshold_analyses": "NOT_REGISTERED_NO_TEST_OR_UTILITY_THRESHOLD_SEARCH",
+  "metric_identity_fields": [
+    "experiment_revision",
+    "line",
+    "dataset",
+    "seed",
+    "method",
+    "replicate",
+    "split",
+    "operating_point",
+    "threshold",
+    "threshold_source",
+    "checkpoint_content_hash"
+  ],
+  "save_confusion_matrix_per_operating_point": true
+}

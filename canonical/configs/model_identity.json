@@ -1,0 +1,43 @@
+{
+  "snapshot": "/root/autodl-tmp/hf-cache-review/hub/models--FacebookAI--roberta-base/snapshots/e2da8e2f811d1448a5b465c236feacd80ffbac7b",
+  "files": [
+    {
+      "bytes": 481,
+      "name": "config.json",
+      "sha256": "ef0185e2aae6e06c5f105a285006952c340e20c7dbf43c86ec82601b13fc45e9"
+    },
+    {
+      "bytes": 456318,
+      "name": "merges.txt",
+      "sha256": "1ce1664773c50f3e0cc8842619a93edc4624525b728b188a9e0be33b7726adc5"
+    },
+    {
+      "bytes": 498818054,
+      "name": "model.safetensors",
+      "sha256": "5bde1d28afb363d0103324efeb5afc8b2b397fe5e04beabb9b1ef355255ade81"
+    },
+    {
+      "bytes": 1355863,
+      "name": "tokenizer.json",
+      "sha256": "847bbeab6174d66a88898f729d52fa8d355fafe1bea101cf960dd404581df70e"
+    },
+    {
+      "bytes": 25,
+      "name": "tokenizer_config.json",
+      "sha256": "994f46754c5bf4014f1aa92d34b1374319c3a6b3f702105cd5b742beaecd18ce"
+    },
+    {
+      "bytes": 898823,
+      "name": "vocab.json",
+      "sha256": "9e7f63c2d15d666b52e21d250d2e513b87c9b713cfa6987a82ed89e5e6e50655"
+    }
+  ],
+  "model": "FacebookAI/roberta-base",
+  "revision": "e2da8e2f811d1448a5b465c236feacd80ffbac7b",
+  "official_manifest": {
+    "path": "contracts/roberta_official_manifest.json",
+    "sha256": "83d8eda53e414b10236285aaecf15a4b32c4368391b28be862eb450ebfb6291d",
+    "bytes": 1093
+  },
+  "weights_included": false
+}

@@ -6,5 +6,4 @@ authors:
   - name: "PDPL-FRD contributors"
 version: "2.0.0-dss-revision"
 repository-code: "https://github.com/john-zp/PDPL-FRD"
-abstract: "Canonical Paper-Spec PDPL, supervised/replay controls, Revised v1, and statistical/Flash auxiliary evidence. Publication metadata must be updated only after confirmed publication."
-
+abstract: "Canonical Paper-Spec PDPL, supervised/replay controls, PDPL-WGM, and statistical/Flash auxiliary evidence. Publication metadata must be updated only after confirmed publication."

@@ -1,0 +1,292 @@
+{
+  "schema_version": 1,
+  "inherited_preprocessing_protocol": "mixed_dedup_v1",
+  "rules": [
+    "Within each dataset: normalize Unicode NFKC, casefold and collapse whitespace; retain punctuation.",
+    "Remove every member of a normalized-text group with conflicting binary labels; remove empty normalized text.",
+    "For remaining duplicate groups retain test first, then valid, then train; lowest original source row breaks ties.",
+    "Keep original split membership and row order of retained samples. Do not use model predictions or performance.",
+    "Do not pool old and cleaned-protocol metrics. Validation/test size and train prevalence may change."
+  ],
+  "split_entries": [
+    {
+      "file": "amazon_cg_or/train.csv",
+      "sha256": "8dfd266fc22ac477fb3946ac4e5615b52816da2fe4bc514387793a8ce3e449bd",
+      "rows": 32318,
+      "columns": [
+        "review_text",
+        "label",
+        "rating",
+        "product_id",
+        "source_dataset",
+        "sample_id",
+        "source_split",
+        "source_row_1based",
+        "dataset_protocol"
+      ],
+      "redistributed": true,
+      "split_ids_file": "splits/amazon_cg_or/train.csv",
+      "split_ids_sha256": "83672139631d574cff5a4b194227120dc6cc73a2a1c6cf1a37f0a9cb42150c3e"
+    },
+    {
+      "file": "amazon_cg_or/valid.csv",
+      "sha256": "2d24a0843a7e2c11ca582f183751372cf046629c300d4c3f041f11ae6e42c833",
+      "rows": 4043,
+      "columns": [
+        "review_text",
+        "label",
+        "rating",
+        "product_id",
+        "source_dataset",
+        "sample_id",
+        "source_split",
+        "source_row_1based",
+        "dataset_protocol"
+      ],
+      "redistributed": true,
+      "split_ids_file": "splits/amazon_cg_or/valid.csv",
+      "split_ids_sha256": "4f7ab96268a4f728da5dee9daf50f370a3b9502ee25922db3ff5efcd6d0b66d9"
+    },
+    {
+      "file": "amazon_cg_or/test.csv",
+      "sha256": "e4f32393a76520d669368bcdfc121e151c990681e0161d12ed2848fe9e399e05",
+      "rows": 4044,
+      "columns": [
+        "review_text",
+        "label",
+        "rating",
+        "product_id",
+        "source_dataset",
+        "sample_id",
+        "source_split",
+        "source_row_1based",
+        "dataset_protocol"
+      ],
+      "redistributed": true,
+      "split_ids_file": "splits/amazon_cg_or/test.csv",
+      "split_ids_sha256": "846655d252f6e827491bcf6ae28d9adc467e6739b0418894facc721fc16672ed"
+    },
+    {
+      "file": "bfrd_bengali/train.csv",
+      "sha256": "277c7a3f6e4a25c2cc89b9a0390b0cedf0cb18c2234931a61d6a67d56290083d",
+      "rows": 7225,
+      "columns": [
+        "review_text",
+        "label",
+        "source_file",
+        "source_dataset",
+        "sample_id",
+        "source_split",
+        "source_row_1based",
+        "dataset_protocol"
+      ],
+      "redistributed": false,
+      "split_ids_file": "splits/bfrd_bengali/train.csv",
+      "split_ids_sha256": "7d591b5502dd5ae3c54b422d462c75d6b1e1e9c7e26e66d612da18494781c39d"
+    },
+    {
+      "file": "bfrd_bengali/valid.csv",
+      "sha256": "d2b4b2ef387ad9cff5ba775a913dd66acce485603b31923dd223470547530f48",
+      "rows": 902,
+      "columns": [
+        "review_text",
+        "label",
+        "source_file",
+        "source_dataset",
+        "sample_id",
+        "source_split",
+        "source_row_1based",
+        "dataset_protocol"
+      ],
+      "redistributed": false,
+      "split_ids_file": "splits/bfrd_bengali/valid.csv",
+      "split_ids_sha256": "968d0ca5d0143c15e858f7e9ff030b68c4ff72c87dc227eaf1002ca4d3750c08"
+    },
+    {
+      "file": "bfrd_bengali/test.csv",
+      "sha256": "d19c601f30dc0cb81694132bbba23df0211b666ab8662ab5029bcfcdc666bc37",
+      "rows": 906,
+      "columns": [
+        "review_text",
+        "label",
+        "source_file",
+        "source_dataset",
+        "sample_id",
+        "source_split",
+        "source_row_1based",
+        "dataset_protocol"
+      ],
+      "redistributed": false,
+      "split_ids_file": "splits/bfrd_bengali/test.csv",
+      "split_ids_sha256": "ad38082e00d2df32012b36d33bc90a914472c0217995b20f7525df43aacb77ca"
+    },
+    {
+      "file": "ott_op_spam_corpus/train.csv",
+      "sha256": "8a7bd14840ab0a908b78dace7ff0d8f0130cdbaea63d3f0d47ba96e2035c99cb",
+      "rows": 1276,
+      "columns": [
+        "review_text",
+        "label",
+        "polarity",
+        "source_dataset",
+        "sample_id",
+        "source_split",
+        "source_row_1based",
+        "dataset_protocol"
+      ],
+      "redistributed": true,
+      "split_ids_file": "splits/ott_op_spam_corpus/train.csv",
+      "split_ids_sha256": "17243c78dd936f29299818dfaa8e8c8141cb2cc87383e1137f085650ff680940"
+    },
+    {
+      "file": "ott_op_spam_corpus/valid.csv",
+      "sha256": "f966ec8edea53e660a94c5b914999a84745efe9a1984a52c052e73193b5a9049",
+      "rows": 160,
+      "columns": [
+        "review_text",
+        "label",
+        "polarity",
+        "source_dataset",
+        "sample_id",
+        "source_split",
+        "source_row_1based",
+        "dataset_protocol"
+      ],
+      "redistributed": true,
+      "split_ids_file": "splits/ott_op_spam_corpus/valid.csv",
+      "split_ids_sha256": "8b3e20782449d71f468b617c112c308a1fa942c397be5185d7208c4f09402480"
+    },
+    {
+      "file": "ott_op_spam_corpus/test.csv",
+      "sha256": "7fbf99da19cf300f826b563251e20399694bc10fc58821dbb3e10ffd147a0e77",
+      "rows": 160,
+      "columns": [
+        "review_text",
+        "label",
+        "polarity",
+        "source_dataset",
+        "sample_id",
+        "source_split",
+        "source_row_1based",
+        "dataset_protocol"
+      ],
+      "redistributed": true,
+      "split_ids_file": "splits/ott_op_spam_corpus/test.csv",
+      "split_ids_sha256": "366509e7db1b15a3b574125ed8aa1c3624a49a7a6ae87c0803b763de5aeba6c6"
+    },
+    {
+      "file": "difraud_product_reviews/train.csv",
+      "sha256": "babb2991f6f8d7597020dca4f19450b02482c5b5d69c5cc5f177256792fc74b3",
+      "rows": 16773,
+      "columns": [
+        "review_text",
+        "label",
+        "source_dataset",
+        "sample_id",
+        "source_split",
+        "source_row_1based",
+        "dataset_protocol"
+      ],
+      "redistributed": true,
+      "split_ids_file": "splits/difraud_product_reviews/train.csv",
+      "split_ids_sha256": "0824725485ebf04260cb82c050ba3c108494ff292172897be8c1ed9c9bcda274"
+    },
+    {
+      "file": "difraud_product_reviews/valid.csv",
+      "sha256": "58778d0e515821c163c6575162d9d1f6fe47d8db22e301593862d28b9dac5170",
+      "rows": 2097,
+      "columns": [
+        "review_text",
+        "label",
+        "source_dataset",
+        "sample_id",
+        "source_split",
+        "source_row_1based",
+        "dataset_protocol"
+      ],
+      "redistributed": true,
+      "split_ids_file": "splits/difraud_product_reviews/valid.csv",
+      "split_ids_sha256": "e11c080580f939500cbafb74dbe176f5d7b8bf6c2b0776d07313e10bbbe72a00"
+    },
+    {
+      "file": "difraud_product_reviews/test.csv",
+      "sha256": "a9a63338ff2c4dc6900433cbd81f9184b802a13271c85c96d50801d4cd15489b",
+      "rows": 2098,
+      "columns": [
+        "review_text",
+        "label",
+        "source_dataset",
+        "sample_id",
+        "source_split",
+        "source_row_1based",
+        "dataset_protocol"
+      ],
+      "redistributed": true,
+      "split_ids_file": "splits/difraud_product_reviews/test.csv",
+      "split_ids_sha256": "06ce1ece99ba1761b5096f87d1d4e17defc948d4333c9ef82ff971706c8fc1f8"
+    }
+  ],
+  "source_files": [
+    {
+      "file": "amazon_cg_or/train.csv",
+      "sha256": "c3649990e8629681667a598d6ff2553cc2a04a72afcdcf976f1d42583d58cfdf",
+      "rows": 32345
+    },
+    {
+      "file": "amazon_cg_or/valid.csv",
+      "sha256": "ea2c29850a7466b3e2a8aa1911fb281e0b5803e9c3e1f29e411960cfe2ba5e40",
+      "rows": 4043
+    },
+    {
+      "file": "amazon_cg_or/test.csv",
+      "sha256": "2e700fb1e7ce0a03bc0987e318c457ea939138e7abcde6bebe9ef7cda82a5006",
+      "rows": 4044
+    },
+    {
+      "file": "bfrd_bengali/train.csv",
+      "sha256": "0eab78048d82e77de61e7beeacfcef0ff965a51a8e278dfd9bed26fdebbc3806",
+      "rows": 7239
+    },
+    {
+      "file": "bfrd_bengali/valid.csv",
+      "sha256": "ae714b2d7a7fa29ed4fd151428380a81b974d163ad33e1c36cebf08f0be2af9b",
+      "rows": 904
+    },
+    {
+      "file": "bfrd_bengali/test.csv",
+      "sha256": "340fa3aeff3f63c341f7604b533a83f29b79b4a3ee7616aadd39a7492abeffb9",
+      "rows": 906
+    },
+    {
+      "file": "ott_op_spam_corpus/train.csv",
+      "sha256": "6ca31aacc3b8af62007dcbedde1525274e7943e48b030af8a77bc8b00e308255",
+      "rows": 1280
+    },
+    {
+      "file": "ott_op_spam_corpus/valid.csv",
+      "sha256": "32d38a4a156789e3822419399eac0cb63cbc51f4266835141d561daa6c5e2607",
+      "rows": 160
+    },
+    {
+      "file": "ott_op_spam_corpus/test.csv",
+      "sha256": "66ad79bfb51901d64c147166585a84af79c792e612cf678c256500139607c58d",
+      "rows": 160
+    },
+    {
+      "file": "difraud_product_reviews/train.csv",
+      "sha256": "52a9cb71f14c26204c961935b652ffb11b994fdbe165c474d4596bf8afb39891",
+      "rows": 16776
+    },
+    {
+      "file": "difraud_product_reviews/valid.csv",
+      "sha256": "066051c86259c0db586078adab1e71d228e9cfca93a0f94c50c165833a873225",
+      "rows": 2097
+    },
+    {
+      "file": "difraud_product_reviews/test.csv",
+      "sha256": "a12adf5c640192b819acdcee20cc8e86b1c3f9c85b5f77c907870c8e86c1606d",
+      "rows": 2098
+    }
+  ],
+  "note": "Checksums bind exact executed data bytes. Split-ID tables contain no review text or class labels. No predictions or model results are included."
+}

@@ -1,0 +1,32 @@
+{
+  "protocol": "mixed_dedup_v1",
+  "function_definitions_ast_identical_to_executed_project": true,
+  "functions": [
+    {
+      "function": "stable_sample_id",
+      "source": "pdpl_frd/revision_data.py",
+      "source_file_sha256": "a43cd27929950e0910da64e090e58b7c28694a78991f1d5bbc8d526bb3d89bc8",
+      "function_ast_sha256": "57ef083c140caa5ec4c3ea52426c56d49db47349a167d80e42e54684ba3d2581"
+    },
+    {
+      "function": "normalized_review_text",
+      "source": "pdpl_frd/revision_data.py",
+      "source_file_sha256": "a43cd27929950e0910da64e090e58b7c28694a78991f1d5bbc8d526bb3d89bc8",
+      "function_ast_sha256": "964f5a5e3d0d44b47a3206bf9cafca378507886bf92b1f6810936e648f5bc3bf"
+    },
+    {
+      "function": "binary_label",
+      "source": "scripts/audit_revision_data.py",
+      "source_file_sha256": "3c51c503f73309521c977f5c4eb5e39a1062cc19361ad3f7ba452fa5c0547a7b",
+      "function_ast_sha256": "b2725f44d94644467b63b9ba624acd0a188d8e63c8306e97e952089883e53b31"
+    },
+    {
+      "function": "prepare",
+      "source": "scripts/prepare_revision_data.py",
+      "source_file_sha256": "15a947a5feadaa0c2fa02f1e652757ba3af22e680508e5c5b888376822a29c7d",
+      "function_ast_sha256": "af9a71f77ea2b92e4a82247ebbffaa8398770747785b3f9bb35fb1bf8c9c6e63"
+    }
+  ],
+  "released_module_sha256": "aace0c1224178bfca22640ec41d7ebcaf24e5ca99d59898ecd09ab3d5b1cc8b3",
+  "data_semantics": "Only the duplicate key is normalized; retained review text is unchanged. No random split is rerun."
+}

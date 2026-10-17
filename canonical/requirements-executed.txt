@@ -1,0 +1,9 @@
+# Recorded executed research environment; install CUDA torch separately if reproducing GPU training.
+# No training is run during publication.
+torch==2.8.0
+transformers==4.46.3
+tokenizers==0.20.3
+numpy==2.3.2
+pandas==2.2.3
+scipy==1.15.3
+scikit-learn==1.6.1

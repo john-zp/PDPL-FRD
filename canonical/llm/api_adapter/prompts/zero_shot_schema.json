@@ -1,0 +1,1 @@
+{"additionalProperties":false,"properties":{"fake_review_probability":{"description":"Direct independent text-only subjective probability; not computed from the cue response.","maximum":1,"minimum":0,"type":"number"}},"required":["fake_review_probability"],"type":"object"}

@@ -1,0 +1,42 @@
+{
+  "frozen/llm_generator_capability_preflight_r2/synthetic_preflight.py": {
+    "sha256": "33f167a5178ea26f347262e62f0a5075430a076bcb572404561ef0959c3c903a",
+    "source": "D:\\jupter_notebook\\PDPL-FRD\\experiments\\llm_generator_capability_preflight_r2\\synthetic_preflight.py"
+  },
+  "frozen/deepseek_generator_capability_preflight_r1/deepseek_preflight.py": {
+    "sha256": "c954ac3177940fa8c55220184a6c5e1a35c347b3001e908cdbd417f2ed918e72",
+    "source": "D:\\jupter_notebook\\PDPL-FRD\\experiments\\deepseek_generator_capability_preflight_r1\\deepseek_preflight.py"
+  },
+  "frozen/deepseek_flash_capability_preflight_r1_20260921/flash_preflight.py": {
+    "sha256": "3acb8261fd00b8222f2d78301241152f8853ef0885e5f4206aed4d0739d66f11",
+    "source": "D:\\jupter_notebook\\PDPL-FRD\\experiments\\deepseek_flash_capability_preflight_r1_20260921\\flash_preflight.py"
+  },
+  "frozen/response_acceptance.py": {
+    "sha256": "53c6395ece7f73308d7d013172de9a776b86c5adac8b1e8c3d184fe19139963d",
+    "source": "D:\\jupter_notebook\\PDPL-FRD\\experiments\\formal_llm_flash_transport_recovery_r1_20260921\\code\\response_acceptance.py"
+  },
+  "prompts/cue_system.txt": {
+    "sha256": "f669fee95231b69b6ba8adfd2abd151cd1b36b2d720b507b17787f16e594b9a0",
+    "source": "D:\\jupter_notebook\\PDPL-FRD\\experiments\\reviewer_supplement_execution_20261011\\llm_plans\\inherited\\cue_system.txt"
+  },
+  "prompts/zero_shot_system.txt": {
+    "sha256": "0064fb9ef941c2747e46e3fb21c093492fee14250ddc36850e1b3f43c06f603d",
+    "source": "D:\\jupter_notebook\\PDPL-FRD\\experiments\\reviewer_supplement_execution_20261011\\llm_plans\\inherited\\zero_shot_system.txt"
+  },
+  "prompts/cue_schema.json": {
+    "sha256": "d82c19bc434d1a4ff3e08882fb3eedfe11b59e24fa3605df91fbce9cd3766ff9",
+    "source": "D:\\jupter_notebook\\PDPL-FRD\\experiments\\reviewer_supplement_execution_20261011\\llm_plans\\inherited\\cue_schema.json"
+  },
+  "prompts/zero_shot_schema.json": {
+    "sha256": "14f76a2974e6c32df6822734532b5344b0e617da8b6217f404a5af6e0cb7efe6",
+    "source": "D:\\jupter_notebook\\PDPL-FRD\\experiments\\reviewer_supplement_execution_20261011\\llm_plans\\inherited\\zero_shot_schema.json"
+  },
+  "prompts/fewshot_system_v1.txt": {
+    "sha256": "dbf9bc1099b51ff0feb8613961f6ade041f793fbdd6398c9fad68563f3bd96b5",
+    "source": "D:\\jupter_notebook\\PDPL-FRD\\experiments\\reviewer_supplement_execution_20261011\\llm_plans\\fewshot_system_v1.txt"
+  },
+  "frozen/fewshot_fixed_examples_and_execution_plan.json": {
+    "sha256": "4950318769a8eae443ad3d0da5153bf34d4aa8f9e28a7161d3af8b0a2ecb41e5",
+    "source": "D:\\jupter_notebook\\PDPL-FRD\\experiments\\reviewer_supplement_execution_20261011\\llm_plans\\fewshot_fixed_examples_and_execution_plan.json"
+  }
+}

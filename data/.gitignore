@@ -1,0 +1,3 @@
+__pycache__/
+*.pyc
+revision_clean/bfrd_bengali/*.csv

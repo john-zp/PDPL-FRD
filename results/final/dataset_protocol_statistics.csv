@@ -1,7 +1,0 @@
-dataset,language,split,N,genuine,fake,fake_prevalence
-amazon_cg_or,NOT_SPECIFIED_IN_MANIFEST,train,32318,16153,16165,16165/32318
-amazon_cg_or,NOT_SPECIFIED_IN_MANIFEST,valid,4043,2056,1987,1987/4043
-amazon_cg_or,NOT_SPECIFIED_IN_MANIFEST,test,4044,2006,2038,2038/4044
-bfrd_bengali,Bengali,train,7225,6157,1068,1068/7225
-bfrd_bengali,Bengali,valid,902,760,142,142/902
-bfrd_bengali,Bengali,test,906,779,127,127/906

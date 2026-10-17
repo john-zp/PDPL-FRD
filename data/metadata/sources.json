@@ -1,0 +1,86 @@
+{
+  "checked_on": "2026-10-17",
+  "sources": [
+    {
+      "dataset": "amazon_cg_or",
+      "source": "https://zenodo.org/records/13444249",
+      "doi": "10.5281/zenodo.13444249",
+      "version": "Zenodo record 13444249, version 1",
+      "file": "cs-103459-fake_reviews_dataset.csv",
+      "source_sha256": "ea03422988824bc917b5f7217e3867e27b597c647d5261adfae73cd7a85e1e1a",
+      "source_md5": "177a386fab45e3f85d140728b2387967",
+      "license": "CC-BY-4.0",
+      "license_evidence": "https://zenodo.org/api/records/13444249",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/legalcode",
+      "rows_before_study_cleaning": 40432,
+      "source_to_processed_verification": "All 40432 text, label, rating and category records matched as a multiset after documented field/label mapping; initial historical shuffle code was not retained.",
+      "original_label_mapping": {
+        "CG": 1,
+        "OR": 0
+      }
+    },
+    {
+      "dataset": "bfrd_bengali",
+      "source": "https://huggingface.co/datasets/shawon95/Bengali-Fake-Review-Dataset",
+      "author_repository": "https://github.com/shahariar-shibli/Bengali-Fake-Reviews-A-Benchmark-Dataset-and-Detection-System",
+      "matching_source_revision": "dc5cfbb420f93742d41053d2bd8f1d5ac3360635",
+      "license": "CC-BY-NC-ND-4.0",
+      "license_evidence": "https://huggingface.co/datasets/shawon95/Bengali-Fake-Review-Dataset/blob/dc5cfbb420f93742d41053d2bd8f1d5ac3360635/README.md",
+      "license_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/legalcode",
+      "files": [
+        {
+          "file": "fake.csv",
+          "rows": 1339,
+          "sha256": "413d67f7b62976282ecc9760752579e6cecda7d1c089f0ad62b96935787a538e"
+        },
+        {
+          "file": "non-fake.csv",
+          "rows": 7710,
+          "sha256": "3ac2b533772a48a9be172fd221e4a4303165ba2181c4e7aef90360717fcf6066"
+        }
+      ],
+      "original_label_mapping": {
+        "0_fake": 1,
+        "1_nonfake": 0
+      },
+      "redistributed_text_or_labels": false,
+      "source_to_local_verification": "Pinned author source CSVs reconstructed all three executed cleaned splits byte-for-byte using released split identities and the documented 0/1 inversion. Verification ran in memory; no BFRD review texts or labels are bundled."
+    },
+    {
+      "dataset": "ott_op_spam_corpus",
+      "source": "https://myleott.com/op_spam_v1.4.zip",
+      "version": "Deceptive Opinion Spam Corpus v1.4",
+      "source_archive_sha256": "e3a61b3709ccaca842aeec7f525e273988cf3b1bab35151712cf89759a6724fa",
+      "license": "CC-BY-NC-SA-3.0",
+      "license_evidence": "op_spam_v1.4/LICENSE bundled in retained source archive",
+      "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/legalcode",
+      "rows_before_study_cleaning": 1600,
+      "split_note": "Saved study 80/10/10 shuffle; source downloader used unsorted rglob, so the published CSVs and IDs are authoritative. These are not the official corpus folds."
+    },
+    {
+      "dataset": "difraud_product_reviews",
+      "source": "https://huggingface.co/datasets/difraud/difraud",
+      "matching_source_revision": "aaaf94b336c563a14806bb4f3f58727bed9ed8d4",
+      "subset": "product_reviews",
+      "license": "MIT",
+      "license_evidence": "https://huggingface.co/datasets/difraud/difraud/blob/aaaf94b336c563a14806bb4f3f58727bed9ed8d4/README.md",
+      "license_note": "Dataset card explicitly declares MIT. It mentions LICENSE.txt, which is absent from this revision; no separate upstream copyright line was supplied.",
+      "source_to_local_verification": "All three raw source JSONLs are byte-identical to the executed retained source files.",
+      "files": [
+        {
+          "file": "train.jsonl",
+          "sha256": "9a2ded5ee6ccd70daa7bc90c8ef9801961ab4d7183a920df9552755379378b9f"
+        },
+        {
+          "file": "validation.jsonl",
+          "sha256": "aa8119bc3bea1feb8d010b07cb698ae3abdb94435585506efc8d511e9a0cb3a7"
+        },
+        {
+          "file": "test.jsonl",
+          "sha256": "2ba96de108e99a0d01dc7b7d74070166f0342aff55de14d6dd7e927575bbd3f7"
+        }
+      ],
+      "source_splitting": "Upstream stratified 80/10/10, seed 42; saved order retained by study."
+    }
+  ]
+}

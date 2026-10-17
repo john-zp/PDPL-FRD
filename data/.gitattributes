@@ -1,0 +1,3 @@
+# Preserve the exact frozen CSV bytes and published checksums on every platform.
+revision_clean/**/*.csv -text
+splits/**/*.csv -text

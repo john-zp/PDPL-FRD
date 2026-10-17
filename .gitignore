@@ -5,7 +5,8 @@ __pycache__/
 venv/
 build/
 tmp/
-data/
+local_data/
+data/inputs/
 outputs/
 cache/
 controlled/
@@ -25,4 +26,3 @@ checkpoints/
 htmlcov/
 *.egg-info/
 dist/
-

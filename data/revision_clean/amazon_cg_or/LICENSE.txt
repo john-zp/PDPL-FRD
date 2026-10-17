@@ -1,0 +1,13 @@
+Dataset license: Creative Commons Attribution 4.0 International (CC BY 4.0).
+Full terms: https://creativecommons.org/licenses/by/4.0/legalcode
+
+Source: Amin Farhan (2024), Fake online reviews detection using advanced machine
+Learning, Zenodo, DOI 10.5281/zenodo.13444249.
+https://zenodo.org/records/13444249
+
+This is the study's adapted CSV representation: labels mapped CG=1/OR=0,
+columns renamed, historical splits retained, normalized duplicates removed,
+and provenance columns added. Retained review strings are not translated.
+The applicable attribution/license notices must accompany further sharing.
+No endorsement by the source creator is implied. This data license is separate
+from the repository software license.

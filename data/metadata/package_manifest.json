@@ -1,0 +1,194 @@
+{
+  "files": [
+    {
+      "path": ".gitattributes",
+      "bytes": 133,
+      "sha256": "bf75ddcfa07c27d5afa719a252453c9c3fe7715a43b37d345f18ced66e8e7b66"
+    },
+    {
+      "path": ".gitignore",
+      "bytes": 53,
+      "sha256": "095cdc88a07c9f5af0d73216f777b3ef39d6de03522f7d044f403d5d8f7c4528"
+    },
+    {
+      "path": "metadata/data_manifest.json",
+      "bytes": 9798,
+      "sha256": "b353a4cafbf7f03a5690ea2a8028e7ae4290777db01e1bc0c1efb66fbc5e64f6"
+    },
+    {
+      "path": "metadata/preprocessing.json",
+      "bytes": 1529,
+      "sha256": "4fa06999a6a915e1b6ae60a5aaa76151594f228733a9648d0b1d0dc5a9e7d09d"
+    },
+    {
+      "path": "metadata/sources.json",
+      "bytes": 4333,
+      "sha256": "9cec7795373419db0e3872ad784929418a458419b566651914ef2c534d358d18"
+    },
+    {
+      "path": "metadata/split_and_mask_identity.json",
+      "bytes": 20684,
+      "sha256": "146c761bf469b23988fe05cfcb655b45e4de831d96690d2e5fb1d7f6b607c046"
+    },
+    {
+      "path": "README.md",
+      "bytes": 7331,
+      "sha256": "d0e2f0d0f19ce1c0e4ff4298fd3de73085bef05ad33c5a4791c96b614baf45c2"
+    },
+    {
+      "path": "revision_clean/amazon_cg_or/LICENSE.txt",
+      "bytes": 724,
+      "sha256": "5ea6faf296fed7755c0b80e212f87b5f4b659dc56f849710fe1506a38707a277"
+    },
+    {
+      "path": "revision_clean/amazon_cg_or/test.csv",
+      "bytes": 1863498,
+      "sha256": "e4f32393a76520d669368bcdfc121e151c990681e0161d12ed2848fe9e399e05"
+    },
+    {
+      "path": "revision_clean/amazon_cg_or/train.csv",
+      "bytes": 15009822,
+      "sha256": "8dfd266fc22ac477fb3946ac4e5615b52816da2fe4bc514387793a8ce3e449bd"
+    },
+    {
+      "path": "revision_clean/amazon_cg_or/valid.csv",
+      "bytes": 1869777,
+      "sha256": "2d24a0843a7e2c11ca582f183751372cf046629c300d4c3f041f11ae6e42c833"
+    },
+    {
+      "path": "revision_clean/bfrd_bengali/README.md",
+      "bytes": 373,
+      "sha256": "3edd11932060d9567c4201dd7e0f46ab0e879f20e22fdd275d170ddabfe1fa64"
+    },
+    {
+      "path": "revision_clean/difraud_product_reviews/ATTRIBUTION.md",
+      "bytes": 1193,
+      "sha256": "d48e910320566d79abd7c0a459143243a30d88756747d8f1c090bdcaf3e395dd"
+    },
+    {
+      "path": "revision_clean/difraud_product_reviews/LICENSE.txt",
+      "bytes": 1286,
+      "sha256": "377069bd8cca274b4fefaa42d141d980c3f2da651a36abdfe3891a4e4ab6fca3"
+    },
+    {
+      "path": "revision_clean/difraud_product_reviews/test.csv",
+      "bytes": 1031400,
+      "sha256": "a9a63338ff2c4dc6900433cbd81f9184b802a13271c85c96d50801d4cd15489b"
+    },
+    {
+      "path": "revision_clean/difraud_product_reviews/train.csv",
+      "bytes": 7951120,
+      "sha256": "babb2991f6f8d7597020dca4f19450b02482c5b5d69c5cc5f177256792fc74b3"
+    },
+    {
+      "path": "revision_clean/difraud_product_reviews/valid.csv",
+      "bytes": 1030173,
+      "sha256": "58778d0e515821c163c6575162d9d1f6fe47d8db22e301593862d28b9dac5170"
+    },
+    {
+      "path": "revision_clean/ott_op_spam_corpus/ATTRIBUTION.md",
+      "bytes": 989,
+      "sha256": "26cf65e6e08ad967ca2356f7ee922a92dab41cceb227ec5ddbbd8c43cb7a76ed"
+    },
+    {
+      "path": "revision_clean/ott_op_spam_corpus/LICENSE",
+      "bytes": 22457,
+      "sha256": "62d88f78ea09b1cdac7255f05a848747ba8150cb765318882746a0e68ab3ca54"
+    },
+    {
+      "path": "revision_clean/ott_op_spam_corpus/test.csv",
+      "bytes": 140412,
+      "sha256": "7fbf99da19cf300f826b563251e20399694bc10fc58821dbb3e10ffd147a0e77"
+    },
+    {
+      "path": "revision_clean/ott_op_spam_corpus/train.csv",
+      "bytes": 1170689,
+      "sha256": "8a7bd14840ab0a908b78dace7ff0d8f0130cdbaea63d3f0d47ba96e2035c99cb"
+    },
+    {
+      "path": "revision_clean/ott_op_spam_corpus/valid.csv",
+      "bytes": 136563,
+      "sha256": "f966ec8edea53e660a94c5b914999a84745efe9a1984a52c052e73193b5a9049"
+    },
+    {
+      "path": "scripts/mixed_dedup_v1.py",
+      "bytes": 6847,
+      "sha256": "aace0c1224178bfca22640ec41d7ebcaf24e5ca99d59898ecd09ab3d5b1cc8b3"
+    },
+    {
+      "path": "scripts/prepare_clean_data.py",
+      "bytes": 794,
+      "sha256": "88527a336486c9bb30a79f8dd68b6681b8861f58064cc2e17547d1d7c54ec44f"
+    },
+    {
+      "path": "scripts/reconstruct_bfrd.py",
+      "bytes": 4764,
+      "sha256": "f4eb7b41e657a319be2805f384c1e032e528ed3a55ad86474395a8add31bfbc5"
+    },
+    {
+      "path": "scripts/verify_data.py",
+      "bytes": 1125,
+      "sha256": "3a58d6b024df4fedd484ee6d3794e0cf8948b30c6eeac3edceed98a6b4f2595f"
+    },
+    {
+      "path": "splits/amazon_cg_or/test.csv",
+      "bytes": 483120,
+      "sha256": "846655d252f6e827491bcf6ae28d9adc467e6739b0418894facc721fc16672ed"
+    },
+    {
+      "path": "splits/amazon_cg_or/train.csv",
+      "bytes": 3985288,
+      "sha256": "83672139631d574cff5a4b194227120dc6cc73a2a1c6cf1a37f0a9cb42150c3e"
+    },
+    {
+      "path": "splits/amazon_cg_or/valid.csv",
+      "bytes": 491086,
+      "sha256": "4f7ab96268a4f728da5dee9daf50f370a3b9502ee25922db3ff5efcd6d0b66d9"
+    },
+    {
+      "path": "splits/bfrd_bengali/test.csv",
+      "bytes": 106746,
+      "sha256": "ad38082e00d2df32012b36d33bc90a914472c0217995b20f7525df43aacb77ca"
+    },
+    {
+      "path": "splits/bfrd_bengali/train.csv",
+      "bytes": 879292,
+      "sha256": "7d591b5502dd5ae3c54b422d462c75d6b1e1e9c7e26e66d612da18494781c39d"
+    },
+    {
+      "path": "splits/bfrd_bengali/valid.csv",
+      "bytes": 108080,
+      "sha256": "968d0ca5d0143c15e858f7e9ff030b68c4ff72c87dc227eaf1002ca4d3750c08"
+    },
+    {
+      "path": "splits/difraud_product_reviews/test.csv",
+      "bytes": 272678,
+      "sha256": "06ce1ece99ba1761b5096f87d1d4e17defc948d4333c9ef82ff971706c8fc1f8"
+    },
+    {
+      "path": "splits/difraud_product_reviews/train.csv",
+      "bytes": 2242203,
+      "sha256": "0824725485ebf04260cb82c050ba3c108494ff292172897be8c1ed9c9bcda274"
+    },
+    {
+      "path": "splits/difraud_product_reviews/valid.csv",
+      "bytes": 276741,
+      "sha256": "e11c080580f939500cbafb74dbe176f5d7b8bf6c2b0776d07313e10bbbe72a00"
+    },
+    {
+      "path": "splits/ott_op_spam_corpus/test.csv",
+      "bytes": 19678,
+      "sha256": "366509e7db1b15a3b574125ed8aa1c3624a49a7a6ae87c0803b763de5aeba6c6"
+    },
+    {
+      "path": "splits/ott_op_spam_corpus/train.csv",
+      "bytes": 161174,
+      "sha256": "17243c78dd936f29299818dfaa8e8c8141cb2cc87383e1137f085650ff680940"
+    },
+    {
+      "path": "splits/ott_op_spam_corpus/valid.csv",
+      "bytes": 19998,
+      "sha256": "8b3e20782449d71f468b617c112c308a1fa942c397be5185d7208c4f09402480"
+    }
+  ]
+}

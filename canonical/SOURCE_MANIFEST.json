@@ -1,0 +1,1571 @@
+{
+  "schema_version": 1,
+  "scope": "Selected unchanged local research sources; current remote source was not verified",
+  "original_sources_modified": false,
+  "training_inference_or_API_executed": false,
+  "M3_Protocol_B_source_found": false,
+  "core_public_interface_verification": {
+    "source_and_release_hash_entries_matched": 16,
+    "byte_identical_modules": 8,
+    "named_core_scientific_AST_symbols_matched": 19,
+    "named_auxiliary_scientific_AST_symbols_matched": [
+      "build_model",
+      "AuxiliaryEngine"
+    ]
+  },
+  "executed_library_versions": {
+    "numpy": "2.3.2",
+    "pandas": "2.2.3",
+    "scikit-learn": "1.6.1",
+    "scipy": "1.15.3",
+    "tokenizers": "0.20.3",
+    "torch": "2.8.0+cu128",
+    "transformers": "4.46.3"
+  },
+  "files": [
+    {
+      "path": "core/runner/frozen/pdpl_frd/__init__.py",
+      "research_source": "experiments/reviewer_supplement_execution_20261011/deployment/package/runner/frozen/pdpl_frd/__init__.py",
+      "sha256": "f613cd62818c4081213cb1e306756da5dc3dc0941e1c65872132736436b729b6",
+      "bytes": 101,
+      "role": "frozen_canonical_engine_or_import_dependency",
+      "stored_run_binding": {
+        "path": "runner/frozen/pdpl_frd/__init__.py",
+        "sha256": "f613cd62818c4081213cb1e306756da5dc3dc0941e1c65872132736436b729b6",
+        "bytes": 101,
+        "role": "frozen_training_source"
+      },
+      "byte_identical": true
+    },
+    {
+      "path": "core/runner/frozen/pdpl_frd/canonical_a_a3.py",
+      "research_source": "experiments/reviewer_supplement_execution_20261011/deployment/package/runner/frozen/pdpl_frd/canonical_a_a3.py",
+      "sha256": "b1ce913b7cbe55a20dcd1f7421c5ec073ef7fa2ac97129eecbe6fbee05204902",
+      "bytes": 20575,
+      "role": "frozen_canonical_engine_or_import_dependency",
+      "stored_run_binding": {
+        "path": "runner/frozen/pdpl_frd/canonical_a_a3.py",
+        "sha256": "b1ce913b7cbe55a20dcd1f7421c5ec073ef7fa2ac97129eecbe6fbee05204902",
+        "bytes": 20575,
+        "role": "frozen_training_source"
+      },
+      "byte_identical": true
+    },
+    {
+      "path": "core/runner/frozen/pdpl_frd/canonical_a_ce.py",
+      "research_source": "experiments/reviewer_supplement_execution_20261011/deployment/package/runner/frozen/pdpl_frd/canonical_a_ce.py",
+      "sha256": "f945cdd1f51d48ef2ec9bb7239e863d2c664926a3992968bbd422cd93912d551",
+      "bytes": 16556,
+      "role": "frozen_canonical_engine_or_import_dependency",
+      "stored_run_binding": {
+        "path": "runner/frozen/pdpl_frd/canonical_a_ce.py",
+        "sha256": "f945cdd1f51d48ef2ec9bb7239e863d2c664926a3992968bbd422cd93912d551",
+        "bytes": 16556,
+        "role": "frozen_training_source"
+      },
+      "byte_identical": true
+    },
+    {
+      "path": "core/runner/frozen/pdpl_frd/canonical_a_data.py",
+      "research_source": "experiments/reviewer_supplement_execution_20261011/deployment/package/runner/frozen/pdpl_frd/canonical_a_data.py",
+      "sha256": "6bf25ea5ee95348d85eef2ed2f7585a6ba5465846f881f9b0cf78c8c8f1fcbf0",
+      "bytes": 16359,
+      "role": "frozen_canonical_engine_or_import_dependency",
+      "stored_run_binding": {
+        "path": "runner/frozen/pdpl_frd/canonical_a_data.py",
+        "sha256": "6bf25ea5ee95348d85eef2ed2f7585a6ba5465846f881f9b0cf78c8c8f1fcbf0",
+        "bytes": 16359,
+        "role": "frozen_training_source"
+      },
+      "byte_identical": true
+    },
+    {
+      "path": "core/runner/frozen/pdpl_frd/canonical_a_gates.py",
+      "research_source": "experiments/reviewer_supplement_execution_20261011/deployment/package/runner/frozen/pdpl_frd/canonical_a_gates.py",
+      "sha256": "a8791772ff2791a3a5f7c8be3320810ffccce6fbe98077c0ccaa0edbe8df3f82",
+      "bytes": 21832,
+      "role": "frozen_canonical_engine_or_import_dependency",
+      "stored_run_binding": {
+        "path": "runner/frozen/pdpl_frd/canonical_a_gates.py",
+        "sha256": "a8791772ff2791a3a5f7c8be3320810ffccce6fbe98077c0ccaa0edbe8df3f82",
+        "bytes": 21832,
+        "role": "frozen_training_source"
+      },
+      "byte_identical": true
+    },
+    {
+      "path": "core/runner/frozen/pdpl_frd/canonical_a_stage.py",
+      "research_source": "experiments/reviewer_supplement_execution_20261011/deployment/package/runner/frozen/pdpl_frd/canonical_a_stage.py",
+      "sha256": "745a76176f70abb605f7325a914db664d111b8ffa2891246531014788f4ce77a",
+      "bytes": 13514,
+      "role": "frozen_canonical_engine_or_import_dependency",
+      "stored_run_binding": {
+        "path": "runner/frozen/pdpl_frd/canonical_a_stage.py",
+        "sha256": "745a76176f70abb605f7325a914db664d111b8ffa2891246531014788f4ce77a",
+        "bytes": 13514,
+        "role": "frozen_training_source"
+      },
+      "byte_identical": true
+    },
+    {
+      "path": "core/runner/frozen/pdpl_frd/canonical_b_ce.py",
+      "research_source": "experiments/reviewer_supplement_execution_20261011/deployment/package/runner/frozen/pdpl_frd/canonical_b_ce.py",
+      "sha256": "65cd0580b52390d7d7ebabf1ba55ba0cc07f133aaced31aa0093a65de8b22d36",
+      "bytes": 16243,
+      "role": "frozen_canonical_engine_or_import_dependency",
+      "stored_run_binding": {
+        "path": "runner/frozen/pdpl_frd/canonical_b_ce.py",
+        "sha256": "65cd0580b52390d7d7ebabf1ba55ba0cc07f133aaced31aa0093a65de8b22d36",
+        "bytes": 16243,
+        "role": "frozen_training_source"
+      },
+      "byte_identical": true
+    },
+    {
+      "path": "core/runner/frozen/pdpl_frd/canonical_b_data.py",
+      "research_source": "experiments/reviewer_supplement_execution_20261011/deployment/package/runner/frozen/pdpl_frd/canonical_b_data.py",
+      "sha256": "be9d81288725e54ae0c1782bf77989f120cb490777689b5892ad87eefc9bebe9",
+      "bytes": 11628,
+      "role": "frozen_canonical_engine_or_import_dependency",
+      "stored_run_binding": {
+        "path": "runner/frozen/pdpl_frd/canonical_b_data.py",
+        "sha256": "be9d81288725e54ae0c1782bf77989f120cb490777689b5892ad87eefc9bebe9",
+        "bytes": 11628,
+        "role": "frozen_training_source"
+      },
+      "byte_identical": true
+    },
+    {
+      "path": "core/runner/frozen/pdpl_frd/canonical_b_gates.py",
+      "research_source": "experiments/reviewer_supplement_execution_20261011/deployment/package/runner/frozen/pdpl_frd/canonical_b_gates.py",
+      "sha256": "9c4b8f1e85522147cc06defd5b8ebfa713edad0daf88b422439bac150520af2f",
+      "bytes": 10642,
+      "role": "frozen_canonical_engine_or_import_dependency",
+      "stored_run_binding": {
+        "path": "runner/frozen/pdpl_frd/canonical_b_gates.py",
+        "sha256": "9c4b8f1e85522147cc06defd5b8ebfa713edad0daf88b422439bac150520af2f",
+        "bytes": 10642,
+        "role": "frozen_training_source"
+      },
+      "byte_identical": true
+    },
+    {
+      "path": "core/runner/frozen/pdpl_frd/canonical_b_pdpl.py",
+      "research_source": "experiments/reviewer_supplement_execution_20261011/deployment/package/runner/frozen/pdpl_frd/canonical_b_pdpl.py",
+      "sha256": "027102a8c583958d012b2c0a2bd7d60077a1b7d0a95ee88118e6dd2b2dc35542",
+      "bytes": 24941,
+      "role": "frozen_canonical_engine_or_import_dependency",
+      "stored_run_binding": {
+        "path": "runner/frozen/pdpl_frd/canonical_b_pdpl.py",
+        "sha256": "027102a8c583958d012b2c0a2bd7d60077a1b7d0a95ee88118e6dd2b2dc35542",
+        "bytes": 24941,
+        "role": "frozen_training_source"
+      },
+      "byte_identical": true
+    },
+    {
+      "path": "core/runner/frozen/pdpl_frd/canonical_b_stage.py",
+      "research_source": "experiments/reviewer_supplement_execution_20261011/deployment/package/runner/frozen/pdpl_frd/canonical_b_stage.py",
+      "sha256": "8ccfa2644b40aecbbe9ce67ca78c68443454bdcdffa6ec39212f4e7d47f361e5",
+      "bytes": 11534,
+      "role": "frozen_canonical_engine_or_import_dependency",
+      "stored_run_binding": {
+        "path": "runner/frozen/pdpl_frd/canonical_b_stage.py",
+        "sha256": "8ccfa2644b40aecbbe9ce67ca78c68443454bdcdffa6ec39212f4e7d47f361e5",
+        "bytes": 11534,
+        "role": "frozen_training_source"
+      },
+      "byte_identical": true
+    },
+    {
+      "path": "core/runner/frozen/pdpl_frd/canonical_ce_data.py",
+      "research_source": "experiments/reviewer_supplement_execution_20261011/deployment/package/runner/frozen/pdpl_frd/canonical_ce_data.py",
+      "sha256": "f74188c0d49aaf9304c3e486c664cf31911f5983f9a1b3aa209a2c29cf2bbbd3",
+      "bytes": 19651,
+      "role": "frozen_canonical_engine_or_import_dependency",
+      "stored_run_binding": {
+        "path": "runner/frozen/pdpl_frd/canonical_ce_data.py",
+        "sha256": "f74188c0d49aaf9304c3e486c664cf31911f5983f9a1b3aa209a2c29cf2bbbd3",
+        "bytes": 19651,
+        "role": "frozen_training_source"
+      },
+      "byte_identical": true
+    },
+    {
+      "path": "core/runner/frozen/pdpl_frd/canonical_ce_runtime.py",
+      "research_source": "experiments/reviewer_supplement_execution_20261011/deployment/package/runner/frozen/pdpl_frd/canonical_ce_runtime.py",
+      "sha256": "0f3df42be08747970c43db835c4802b535e44314d7ba00723fd080317af0c0e7",
+      "bytes": 4192,
+      "role": "frozen_canonical_engine_or_import_dependency",
+      "stored_run_binding": {
+        "path": "runner/frozen/pdpl_frd/canonical_ce_runtime.py",
+        "sha256": "0f3df42be08747970c43db835c4802b535e44314d7ba00723fd080317af0c0e7",
+        "bytes": 4192,
+        "role": "frozen_training_source"
+      },
+      "byte_identical": true
+    },
+    {
+      "path": "core/runner/frozen/pdpl_frd/canonical_data.py",
+      "research_source": "experiments/reviewer_supplement_execution_20261011/deployment/package/runner/frozen/pdpl_frd/canonical_data.py",
+      "sha256": "12dfe1033de5bd3dfe2b98f53991a73aaea6459a2f0a98c024205c2e762d8eda",
+      "bytes": 12197,
+      "role": "frozen_canonical_engine_or_import_dependency",
+      "stored_run_binding": {
+        "path": "runner/frozen/pdpl_frd/canonical_data.py",
+        "sha256": "12dfe1033de5bd3dfe2b98f53991a73aaea6459a2f0a98c024205c2e762d8eda",
+        "bytes": 12197,
+        "role": "frozen_training_source"
+      },
+      "byte_identical": true
+    },
+    {
+      "path": "core/runner/frozen/pdpl_frd/canonical_evaluation.py",
+      "research_source": "experiments/reviewer_supplement_execution_20261011/deployment/package/runner/frozen/pdpl_frd/canonical_evaluation.py",
+      "sha256": "ee0754d9959f4c80eeededc4c085e3638feea17abaf4e634f34fcc3fb11312cd",
+      "bytes": 3306,
+      "role": "frozen_canonical_engine_or_import_dependency",
+      "stored_run_binding": {
+        "path": "runner/frozen/pdpl_frd/canonical_evaluation.py",
+        "sha256": "ee0754d9959f4c80eeededc4c085e3638feea17abaf4e634f34fcc3fb11312cd",
+        "bytes": 3306,
+        "role": "frozen_training_source"
+      },
+      "byte_identical": true
+    },
+    {
+      "path": "core/runner/frozen/pdpl_frd/canonical_math.py",
+      "research_source": "experiments/reviewer_supplement_execution_20261011/deployment/package/runner/frozen/pdpl_frd/canonical_math.py",
+      "sha256": "a466acb8c640eff200a9f8db8c2b68bff3deba29cacfed3dec17a8da3a4949aa",
+      "bytes": 9084,
+      "role": "frozen_canonical_engine_or_import_dependency",
+      "stored_run_binding": {
+        "path": "runner/frozen/pdpl_frd/canonical_math.py",
+        "sha256": "a466acb8c640eff200a9f8db8c2b68bff3deba29cacfed3dec17a8da3a4949aa",
+        "bytes": 9084,
+        "role": "frozen_training_source"
+      },
+      "byte_identical": true
+    },
+    {
+      "path": "core/runner/frozen/pdpl_frd/canonical_runner.py",
+      "research_source": "experiments/reviewer_supplement_execution_20261011/deployment/package/runner/frozen/pdpl_frd/canonical_runner.py",
+      "sha256": "ecab7696be0891845675d7bd4d5097ec8ed17aabe04fe3234d018a0225d62bc2",
+      "bytes": 28476,
+      "role": "frozen_canonical_engine_or_import_dependency",
+      "stored_run_binding": {
+        "path": "runner/frozen/pdpl_frd/canonical_runner.py",
+        "sha256": "ecab7696be0891845675d7bd4d5097ec8ed17aabe04fe3234d018a0225d62bc2",
+        "bytes": 28476,
+        "role": "frozen_training_source"
+      },
+      "byte_identical": true
+    },
+    {
+      "path": "core/runner/frozen/pdpl_frd/canonical_runtime.py",
+      "research_source": "experiments/reviewer_supplement_execution_20261011/deployment/package/runner/frozen/pdpl_frd/canonical_runtime.py",
+      "sha256": "ed6e6a76ac390d0141bda3095c4890d21fcd798ba7e97bf1bb07409b9637beca",
+      "bytes": 6490,
+      "role": "frozen_canonical_engine_or_import_dependency",
+      "stored_run_binding": {
+        "path": "runner/frozen/pdpl_frd/canonical_runtime.py",
+        "sha256": "ed6e6a76ac390d0141bda3095c4890d21fcd798ba7e97bf1bb07409b9637beca",
+        "bytes": 6490,
+        "role": "frozen_training_source"
+      },
+      "byte_identical": true
+    },
+    {
+      "path": "core/runner/frozen/pdpl_frd/losses.py",
+      "research_source": "experiments/reviewer_supplement_execution_20261011/deployment/package/runner/frozen/pdpl_frd/losses.py",
+      "sha256": "a0547abde51e196b31445df2c55e0db6445228d1e27f546613f39df3c46a9c87",
+      "bytes": 4884,
+      "role": "frozen_canonical_engine_or_import_dependency",
+      "stored_run_binding": {
+        "path": "runner/frozen/pdpl_frd/losses.py",
+        "sha256": "a0547abde51e196b31445df2c55e0db6445228d1e27f546613f39df3c46a9c87",
+        "bytes": 4884,
+        "role": "frozen_training_source"
+      },
+      "byte_identical": true
+    },
+    {
+      "path": "core/runner/frozen/pdpl_frd/model.py",
+      "research_source": "experiments/reviewer_supplement_execution_20261011/deployment/package/runner/frozen/pdpl_frd/model.py",
+      "sha256": "879b22834421734994a521c03502e1c9416316c7a82d74f722da5ceae5c2ce9f",
+      "bytes": 7827,
+      "role": "frozen_canonical_engine_or_import_dependency",
+      "stored_run_binding": {
+        "path": "runner/frozen/pdpl_frd/model.py",
+        "sha256": "879b22834421734994a521c03502e1c9416316c7a82d74f722da5ceae5c2ce9f",
+        "bytes": 7827,
+        "role": "frozen_training_source"
+      },
+      "byte_identical": true
+    },
+    {
+      "path": "core/runner/frozen/pdpl_frd/reproducibility.py",
+      "research_source": "experiments/reviewer_supplement_execution_20261011/deployment/package/runner/frozen/pdpl_frd/reproducibility.py",
+      "sha256": "8ba1ed7de44120a67b234632841ea7434a7519ac6fbcf036ed769acf9b459757",
+      "bytes": 3940,
+      "role": "frozen_canonical_engine_or_import_dependency",
+      "stored_run_binding": {
+        "path": "runner/frozen/pdpl_frd/reproducibility.py",
+        "sha256": "8ba1ed7de44120a67b234632841ea7434a7519ac6fbcf036ed769acf9b459757",
+        "bytes": 3940,
+        "role": "frozen_training_source"
+      },
+      "byte_identical": true
+    },
+    {
+      "path": "core/runner/frozen/pdpl_frd/revised_v1_grid_runner.py",
+      "research_source": "experiments/reviewer_supplement_execution_20261011/deployment/package/runner/frozen/pdpl_frd/revised_v1_grid_runner.py",
+      "sha256": "10d49b8c30ae4af23a82d4dce532be9f3d942a10bfa88849e05fca64911e4774",
+      "bytes": 21240,
+      "role": "frozen_canonical_engine_or_import_dependency",
+      "stored_run_binding": {
+        "path": "runner/frozen/pdpl_frd/revised_v1_grid_runner.py",
+        "sha256": "10d49b8c30ae4af23a82d4dce532be9f3d942a10bfa88849e05fca64911e4774",
+        "bytes": 21240,
+        "role": "frozen_training_source"
+      },
+      "byte_identical": true
+    },
+    {
+      "path": "core/runner/frozen/pdpl_frd/revised_v1_math.py",
+      "research_source": "experiments/reviewer_supplement_execution_20261011/deployment/package/runner/frozen/pdpl_frd/revised_v1_math.py",
+      "sha256": "176bd51072d29f7d24537461359ca88a7ea2dfb519c04f7f796e6f30bbc95b50",
+      "bytes": 3972,
+      "role": "frozen_canonical_engine_or_import_dependency",
+      "stored_run_binding": {
+        "path": "runner/frozen/pdpl_frd/revised_v1_math.py",
+        "sha256": "176bd51072d29f7d24537461359ca88a7ea2dfb519c04f7f796e6f30bbc95b50",
+        "bytes": 3972,
+        "role": "frozen_training_source"
+      },
+      "byte_identical": true
+    },
+    {
+      "path": "core/runner/scope_adapter.py",
+      "research_source": "experiments/ott_difraud_core_execution_20261010/runtime_repair_r2/adapter/scope_adapter.py",
+      "sha256": "e8a99af1fa430eb1007006d08a77f5b94dc4157d5c66f7e6eeba2e810fda63dc",
+      "bytes": 40253,
+      "role": "historical_scope_and_filesystem_adapter",
+      "stored_run_binding": {
+        "sha256": "e8a99af1fa430eb1007006d08a77f5b94dc4157d5c66f7e6eeba2e810fda63dc",
+        "manifest": "experiments/ott_difraud_core_execution_20261010/runtime_repair_r3/formal_test_final_results/records/runner_integrity_manifest.json"
+      },
+      "byte_identical": true
+    },
+    {
+      "path": "configs/common_config.json",
+      "research_source": "experiments/reviewer_supplement_execution_20261011/deployment/package/contracts/common_config.json",
+      "sha256": "79e4426f38d8fbd87d058066f21c02986072844d71ce602232697d0c96cb9e56",
+      "bytes": 736,
+      "role": "frozen_scientific_configuration",
+      "stored_run_binding": {
+        "path": "contracts/common_config.json",
+        "sha256": "79e4426f38d8fbd87d058066f21c02986072844d71ce602232697d0c96cb9e56",
+        "bytes": 736,
+        "role": "common_config"
+      },
+      "byte_identical": true
+    },
+    {
+      "path": "configs/paper_spec_math.json",
+      "research_source": "experiments/reviewer_supplement_execution_20261011/deployment/package/contracts/paper_spec_math.json",
+      "sha256": "8a38c700c0a187c923531889e323e2c5cf52fe65232014278e544676a4d6b7ab",
+      "bytes": 1174,
+      "role": "frozen_scientific_configuration",
+      "stored_run_binding": {
+        "path": "contracts/paper_spec_math.json",
+        "sha256": "8a38c700c0a187c923531889e323e2c5cf52fe65232014278e544676a4d6b7ab",
+        "bytes": 1174,
+        "role": "paper_spec_math"
+      },
+      "byte_identical": true
+    },
+    {
+      "path": "configs/evaluation.json",
+      "research_source": "experiments/reviewer_supplement_execution_20261011/deployment/package/contracts/evaluation.json",
+      "sha256": "de6ccb8684a29e53f9444c7a0bb3984e9e7310e04a3f6614aa61d933dd6fa64e",
+      "bytes": 3845,
+      "role": "frozen_scientific_configuration",
+      "stored_run_binding": {
+        "path": "contracts/evaluation.json",
+        "sha256": "de6ccb8684a29e53f9444c7a0bb3984e9e7310e04a3f6614aa61d933dd6fa64e",
+        "bytes": 3845,
+        "role": "evaluation_contract"
+      },
+      "byte_identical": true
+    },
+    {
+      "path": "configs/model_identity.json",
+      "research_source": "experiments/reviewer_supplement_execution_20261011/deployment/package/contracts/model_identity.json",
+      "sha256": "b80dbf25fdceea0fe4b89321045761445134ff6bddc53f2129e963f87910543e",
+      "bytes": 1371,
+      "role": "frozen_scientific_configuration",
+      "stored_run_binding": {
+        "path": "contracts/model_identity.json",
+        "sha256": "b80dbf25fdceea0fe4b89321045761445134ff6bddc53f2129e963f87910543e",
+        "bytes": 1371,
+        "role": "external_model_identity"
+      },
+      "byte_identical": true
+    },
+    {
+      "path": "usb/pseudolabel_engine.py",
+      "research_source": "experiments/reviewer_supplement_execution_20261011/deployment/package/engines/pseudolabel_engine.py",
+      "sha256": "690423d9430ea2c78fbf170fd06e854e72981f5acc4964697302dbbe4be50609",
+      "bytes": 15343,
+      "role": "executed_USB_matched_RoBERTa_source",
+      "stored_run_binding": {
+        "path": "engines/pseudolabel_engine.py",
+        "sha256": "690423d9430ea2c78fbf170fd06e854e72981f5acc4964697302dbbe4be50609",
+        "bytes": 15343,
+        "role": "independent_engine"
+      },
+      "byte_identical": true
+    },
+    {
+      "path": "usb/pseudolabel_inputs.py",
+      "research_source": "experiments/reviewer_supplement_execution_20261011/deployment/package/engines/pseudolabel_inputs.py",
+      "sha256": "37695a626ddb56631b47c6f02680024321fcd67207b7817363947cd0e779f4f6",
+      "bytes": 4665,
+      "role": "executed_USB_matched_RoBERTa_source",
+      "stored_run_binding": {
+        "path": "engines/pseudolabel_inputs.py",
+        "sha256": "37695a626ddb56631b47c6f02680024321fcd67207b7817363947cd0e779f4f6",
+        "bytes": 4665,
+        "role": "independent_engine"
+      },
+      "byte_identical": true
+    },
+    {
+      "path": "mechanism/src/engines/mechanism_engine.py",
+      "research_source": "mechanism_ablation_extension/src/engines/mechanism_engine.py",
+      "sha256": "67d7fe38fb00fb75f8eb557892bfcbfa714c5e67c17a40311df318877d04bf5b",
+      "bytes": 21489,
+      "role": "executed_mechanism_source_or_dependency",
+      "stored_run_binding": {
+        "bytes": 21489,
+        "path": "src/engines/mechanism_engine.py",
+        "sha256": "67d7fe38fb00fb75f8eb557892bfcbfa714c5e67c17a40311df318877d04bf5b"
+      },
+      "byte_identical": true
+    },
+    {
+      "path": "mechanism/src/engines/checkpoint_storage.py",
+      "research_source": "mechanism_ablation_extension/src/engines/checkpoint_storage.py",
+      "sha256": "6a3235aedb114f64caed372a21607b8a308e972416bd1e7723e1009512a30004",
+      "bytes": 1796,
+      "role": "executed_mechanism_source_or_dependency",
+      "stored_run_binding": {
+        "bytes": 1796,
+        "path": "src/engines/checkpoint_storage.py",
+        "sha256": "6a3235aedb114f64caed372a21607b8a308e972416bd1e7723e1009512a30004"
+      },
+      "byte_identical": true
+    },
+    {
+      "path": "mechanism/src/engines/source_ablation_engine.py",
+      "research_source": "mechanism_ablation_extension/src/engines/source_ablation_engine.py",
+      "sha256": "b72d1c9316416d410a103e2e16dc91980156c3a2d110e273a46f945add86de8b",
+      "bytes": 18435,
+      "role": "executed_mechanism_source_or_dependency",
+      "stored_run_binding": {
+        "bytes": 18435,
+        "path": "src/engines/source_ablation_engine.py",
+        "sha256": "b72d1c9316416d410a103e2e16dc91980156c3a2d110e273a46f945add86de8b"
+      },
+      "byte_identical": true
+    },
+    {
+      "path": "mechanism/src/runtime/supplement_worker.py",
+      "research_source": "mechanism_ablation_extension/src/runtime/supplement_worker.py",
+      "sha256": "e1ffef719968c54c799d8f91b870300b4c50248c50843e396a45ef6a13d0ef14",
+      "bytes": 17132,
+      "role": "executed_mechanism_source_or_dependency",
+      "stored_run_binding": {
+        "bytes": 17132,
+        "path": "src/runtime/supplement_worker.py",
+        "sha256": "e1ffef719968c54c799d8f91b870300b4c50248c50843e396a45ef6a13d0ef14"
+      },
+      "byte_identical": true
+    },
+    {
+      "path": "mechanism/src/runtime/access_audit.py",
+      "research_source": "mechanism_ablation_extension/src/runtime/access_audit.py",
+      "sha256": "97697163213682f4913a5cbbbe62cc97b705e7ab0c9fe950c3b1ad9112f726d7",
+      "bytes": 10182,
+      "role": "executed_mechanism_source_or_dependency",
+      "stored_run_binding": {
+        "bytes": 10182,
+        "path": "src/runtime/access_audit.py",
+        "sha256": "97697163213682f4913a5cbbbe62cc97b705e7ab0c9fe950c3b1ad9112f726d7"
+      },
+      "byte_identical": true
+    },
+    {
+      "path": "mechanism/src/runtime/supplement_test.py",
+      "research_source": "mechanism_ablation_extension/src/runtime/supplement_test.py",
+      "sha256": "9953722d9e55b4e4c5f7f076e5e7937baa3161a38cccb94d0f59a9f19b32e8b0",
+      "bytes": 31402,
+      "role": "executed_mechanism_source_or_dependency",
+      "stored_run_binding": {
+        "bytes": 31402,
+        "path": "src/runtime/supplement_test.py",
+        "sha256": "9953722d9e55b4e4c5f7f076e5e7937baa3161a38cccb94d0f59a9f19b32e8b0"
+      },
+      "byte_identical": true
+    },
+    {
+      "path": "mechanism/src/runtime/supplement_repro.py",
+      "research_source": "mechanism_ablation_extension/src/runtime/supplement_repro.py",
+      "sha256": "0208dada2c9bb9d78d86b7f0b2b895079f27834aa1516449856730d108320a45",
+      "bytes": 27164,
+      "role": "executed_mechanism_source_or_dependency",
+      "stored_run_binding": {
+        "bytes": 27164,
+        "path": "src/runtime/supplement_repro.py",
+        "sha256": "0208dada2c9bb9d78d86b7f0b2b895079f27834aa1516449856730d108320a45"
+      },
+      "byte_identical": true
+    },
+    {
+      "path": "mechanism/src/runtime/reuse_gate.py",
+      "research_source": "mechanism_ablation_extension/src/runtime/reuse_gate.py",
+      "sha256": "6ec434ce558f6909179fbd050009c7175d3b0230ada7b6768acd566869b9bf49",
+      "bytes": 2647,
+      "role": "executed_mechanism_source_or_dependency",
+      "stored_run_binding": {
+        "bytes": 2647,
+        "path": "src/runtime/reuse_gate.py",
+        "sha256": "6ec434ce558f6909179fbd050009c7175d3b0230ada7b6768acd566869b9bf49"
+      },
+      "byte_identical": true
+    },
+    {
+      "path": "mechanism/src/runner/frozen/pdpl_frd/__init__.py",
+      "research_source": "mechanism_ablation_extension/src/runner/frozen/pdpl_frd/__init__.py",
+      "sha256": "f613cd62818c4081213cb1e306756da5dc3dc0941e1c65872132736436b729b6",
+      "bytes": 101,
+      "role": "mechanism_frozen_import_dependency",
+      "stored_run_binding": {
+        "bytes": 101,
+        "path": "src/runner/frozen/pdpl_frd/__init__.py",
+        "sha256": "f613cd62818c4081213cb1e306756da5dc3dc0941e1c65872132736436b729b6"
+      },
+      "byte_identical": true
+    },
+    {
+      "path": "mechanism/src/runner/frozen/pdpl_frd/canonical_a_a3.py",
+      "research_source": "mechanism_ablation_extension/src/runner/frozen/pdpl_frd/canonical_a_a3.py",
+      "sha256": "b1ce913b7cbe55a20dcd1f7421c5ec073ef7fa2ac97129eecbe6fbee05204902",
+      "bytes": 20575,
+      "role": "mechanism_frozen_import_dependency",
+      "stored_run_binding": {
+        "bytes": 20575,
+        "path": "src/runner/frozen/pdpl_frd/canonical_a_a3.py",
+        "sha256": "b1ce913b7cbe55a20dcd1f7421c5ec073ef7fa2ac97129eecbe6fbee05204902"
+      },
+      "byte_identical": true
+    },
+    {
+      "path": "mechanism/src/runner/frozen/pdpl_frd/canonical_a_ce.py",
+      "research_source": "mechanism_ablation_extension/src/runner/frozen/pdpl_frd/canonical_a_ce.py",
+      "sha256": "f945cdd1f51d48ef2ec9bb7239e863d2c664926a3992968bbd422cd93912d551",
+      "bytes": 16556,
+      "role": "mechanism_frozen_import_dependency",
+      "stored_run_binding": {
+        "bytes": 16556,
+        "path": "src/runner/frozen/pdpl_frd/canonical_a_ce.py",
+        "sha256": "f945cdd1f51d48ef2ec9bb7239e863d2c664926a3992968bbd422cd93912d551"
+      },
+      "byte_identical": true
+    },
+    {
+      "path": "mechanism/src/runner/frozen/pdpl_frd/canonical_a_data.py",
+      "research_source": "mechanism_ablation_extension/src/runner/frozen/pdpl_frd/canonical_a_data.py",
+      "sha256": "6bf25ea5ee95348d85eef2ed2f7585a6ba5465846f881f9b0cf78c8c8f1fcbf0",
+      "bytes": 16359,
+      "role": "mechanism_frozen_import_dependency",
+      "stored_run_binding": {
+        "bytes": 16359,
+        "path": "src/runner/frozen/pdpl_frd/canonical_a_data.py",
+        "sha256": "6bf25ea5ee95348d85eef2ed2f7585a6ba5465846f881f9b0cf78c8c8f1fcbf0"
+      },
+      "byte_identical": true
+    },
+    {
+      "path": "mechanism/src/runner/frozen/pdpl_frd/canonical_a_gates.py",
+      "research_source": "mechanism_ablation_extension/src/runner/frozen/pdpl_frd/canonical_a_gates.py",
+      "sha256": "a8791772ff2791a3a5f7c8be3320810ffccce6fbe98077c0ccaa0edbe8df3f82",
+      "bytes": 21832,
+      "role": "mechanism_frozen_import_dependency",
+      "stored_run_binding": {
+        "bytes": 21832,
+        "path": "src/runner/frozen/pdpl_frd/canonical_a_gates.py",
+        "sha256": "a8791772ff2791a3a5f7c8be3320810ffccce6fbe98077c0ccaa0edbe8df3f82"
+      },
+      "byte_identical": true
+    },
+    {
+      "path": "mechanism/src/runner/frozen/pdpl_frd/canonical_a_stage.py",
+      "research_source": "mechanism_ablation_extension/src/runner/frozen/pdpl_frd/canonical_a_stage.py",
+      "sha256": "745a76176f70abb605f7325a914db664d111b8ffa2891246531014788f4ce77a",
+      "bytes": 13514,
+      "role": "mechanism_frozen_import_dependency",
+      "stored_run_binding": {
+        "bytes": 13514,
+        "path": "src/runner/frozen/pdpl_frd/canonical_a_stage.py",
+        "sha256": "745a76176f70abb605f7325a914db664d111b8ffa2891246531014788f4ce77a"
+      },
+      "byte_identical": true
+    },
+    {
+      "path": "mechanism/src/runner/frozen/pdpl_frd/canonical_b_ce.py",
+      "research_source": "mechanism_ablation_extension/src/runner/frozen/pdpl_frd/canonical_b_ce.py",
+      "sha256": "65cd0580b52390d7d7ebabf1ba55ba0cc07f133aaced31aa0093a65de8b22d36",
+      "bytes": 16243,
+      "role": "mechanism_frozen_import_dependency",
+      "stored_run_binding": {
+        "bytes": 16243,
+        "path": "src/runner/frozen/pdpl_frd/canonical_b_ce.py",
+        "sha256": "65cd0580b52390d7d7ebabf1ba55ba0cc07f133aaced31aa0093a65de8b22d36"
+      },
+      "byte_identical": true
+    },
+    {
+      "path": "mechanism/src/runner/frozen/pdpl_frd/canonical_b_data.py",
+      "research_source": "mechanism_ablation_extension/src/runner/frozen/pdpl_frd/canonical_b_data.py",
+      "sha256": "be9d81288725e54ae0c1782bf77989f120cb490777689b5892ad87eefc9bebe9",
+      "bytes": 11628,
+      "role": "mechanism_frozen_import_dependency",
+      "stored_run_binding": {
+        "bytes": 11628,
+        "path": "src/runner/frozen/pdpl_frd/canonical_b_data.py",
+        "sha256": "be9d81288725e54ae0c1782bf77989f120cb490777689b5892ad87eefc9bebe9"
+      },
+      "byte_identical": true
+    },
+    {
+      "path": "mechanism/src/runner/frozen/pdpl_frd/canonical_b_gates.py",
+      "research_source": "mechanism_ablation_extension/src/runner/frozen/pdpl_frd/canonical_b_gates.py",
+      "sha256": "9c4b8f1e85522147cc06defd5b8ebfa713edad0daf88b422439bac150520af2f",
+      "bytes": 10642,
+      "role": "mechanism_frozen_import_dependency",
+      "stored_run_binding": {
+        "bytes": 10642,
+        "path": "src/runner/frozen/pdpl_frd/canonical_b_gates.py",
+        "sha256": "9c4b8f1e85522147cc06defd5b8ebfa713edad0daf88b422439bac150520af2f"
+      },
+      "byte_identical": true
+    },
+    {
+      "path": "mechanism/src/runner/frozen/pdpl_frd/canonical_b_pdpl.py",
+      "research_source": "mechanism_ablation_extension/src/runner/frozen/pdpl_frd/canonical_b_pdpl.py",
+      "sha256": "027102a8c583958d012b2c0a2bd7d60077a1b7d0a95ee88118e6dd2b2dc35542",
+      "bytes": 24941,
+      "role": "mechanism_frozen_import_dependency",
+      "stored_run_binding": {
+        "bytes": 24941,
+        "path": "src/runner/frozen/pdpl_frd/canonical_b_pdpl.py",
+        "sha256": "027102a8c583958d012b2c0a2bd7d60077a1b7d0a95ee88118e6dd2b2dc35542"
+      },
+      "byte_identical": true
+    },
+    {
+      "path": "mechanism/src/runner/frozen/pdpl_frd/canonical_b_stage.py",
+      "research_source": "mechanism_ablation_extension/src/runner/frozen/pdpl_frd/canonical_b_stage.py",
+      "sha256": "8ccfa2644b40aecbbe9ce67ca78c68443454bdcdffa6ec39212f4e7d47f361e5",
+      "bytes": 11534,
+      "role": "mechanism_frozen_import_dependency",
+      "stored_run_binding": {
+        "bytes": 11534,
+        "path": "src/runner/frozen/pdpl_frd/canonical_b_stage.py",
+        "sha256": "8ccfa2644b40aecbbe9ce67ca78c68443454bdcdffa6ec39212f4e7d47f361e5"
+      },
+      "byte_identical": true
+    },
+    {
+      "path": "mechanism/src/runner/frozen/pdpl_frd/canonical_ce_data.py",
+      "research_source": "mechanism_ablation_extension/src/runner/frozen/pdpl_frd/canonical_ce_data.py",
+      "sha256": "f74188c0d49aaf9304c3e486c664cf31911f5983f9a1b3aa209a2c29cf2bbbd3",
+      "bytes": 19651,
+      "role": "mechanism_frozen_import_dependency",
+      "stored_run_binding": {
+        "bytes": 19651,
+        "path": "src/runner/frozen/pdpl_frd/canonical_ce_data.py",
+        "sha256": "f74188c0d49aaf9304c3e486c664cf31911f5983f9a1b3aa209a2c29cf2bbbd3"
+      },
+      "byte_identical": true
+    },
+    {
+      "path": "mechanism/src/runner/frozen/pdpl_frd/canonical_ce_runtime.py",
+      "research_source": "mechanism_ablation_extension/src/runner/frozen/pdpl_frd/canonical_ce_runtime.py",
+      "sha256": "0f3df42be08747970c43db835c4802b535e44314d7ba00723fd080317af0c0e7",
+      "bytes": 4192,
+      "role": "mechanism_frozen_import_dependency",
+      "stored_run_binding": {
+        "bytes": 4192,
+        "path": "src/runner/frozen/pdpl_frd/canonical_ce_runtime.py",
+        "sha256": "0f3df42be08747970c43db835c4802b535e44314d7ba00723fd080317af0c0e7"
+      },
+      "byte_identical": true
+    },
+    {
+      "path": "mechanism/src/runner/frozen/pdpl_frd/canonical_data.py",
+      "research_source": "mechanism_ablation_extension/src/runner/frozen/pdpl_frd/canonical_data.py",
+      "sha256": "12dfe1033de5bd3dfe2b98f53991a73aaea6459a2f0a98c024205c2e762d8eda",
+      "bytes": 12197,
+      "role": "mechanism_frozen_import_dependency",
+      "stored_run_binding": {
+        "bytes": 12197,
+        "path": "src/runner/frozen/pdpl_frd/canonical_data.py",
+        "sha256": "12dfe1033de5bd3dfe2b98f53991a73aaea6459a2f0a98c024205c2e762d8eda"
+      },
+      "byte_identical": true
+    },
+    {
+      "path": "mechanism/src/runner/frozen/pdpl_frd/canonical_evaluation.py",
+      "research_source": "mechanism_ablation_extension/src/runner/frozen/pdpl_frd/canonical_evaluation.py",
+      "sha256": "ee0754d9959f4c80eeededc4c085e3638feea17abaf4e634f34fcc3fb11312cd",
+      "bytes": 3306,
+      "role": "mechanism_frozen_import_dependency",
+      "stored_run_binding": {
+        "bytes": 3306,
+        "path": "src/runner/frozen/pdpl_frd/canonical_evaluation.py",
+        "sha256": "ee0754d9959f4c80eeededc4c085e3638feea17abaf4e634f34fcc3fb11312cd"
+      },
+      "byte_identical": true
+    },
+    {
+      "path": "mechanism/src/runner/frozen/pdpl_frd/canonical_math.py",
+      "research_source": "mechanism_ablation_extension/src/runner/frozen/pdpl_frd/canonical_math.py",
+      "sha256": "a466acb8c640eff200a9f8db8c2b68bff3deba29cacfed3dec17a8da3a4949aa",
+      "bytes": 9084,
+      "role": "mechanism_frozen_import_dependency",
+      "stored_run_binding": {
+        "bytes": 9084,
+        "path": "src/runner/frozen/pdpl_frd/canonical_math.py",
+        "sha256": "a466acb8c640eff200a9f8db8c2b68bff3deba29cacfed3dec17a8da3a4949aa"
+      },
+      "byte_identical": true
+    },
+    {
+      "path": "mechanism/src/runner/frozen/pdpl_frd/canonical_runner.py",
+      "research_source": "mechanism_ablation_extension/src/runner/frozen/pdpl_frd/canonical_runner.py",
+      "sha256": "ecab7696be0891845675d7bd4d5097ec8ed17aabe04fe3234d018a0225d62bc2",
+      "bytes": 28476,
+      "role": "mechanism_frozen_import_dependency",
+      "stored_run_binding": {
+        "bytes": 28476,
+        "path": "src/runner/frozen/pdpl_frd/canonical_runner.py",
+        "sha256": "ecab7696be0891845675d7bd4d5097ec8ed17aabe04fe3234d018a0225d62bc2"
+      },
+      "byte_identical": true
+    },
+    {
+      "path": "mechanism/src/runner/frozen/pdpl_frd/canonical_runtime.py",
+      "research_source": "mechanism_ablation_extension/src/runner/frozen/pdpl_frd/canonical_runtime.py",
+      "sha256": "ed6e6a76ac390d0141bda3095c4890d21fcd798ba7e97bf1bb07409b9637beca",
+      "bytes": 6490,
+      "role": "mechanism_frozen_import_dependency",
+      "stored_run_binding": {
+        "bytes": 6490,
+        "path": "src/runner/frozen/pdpl_frd/canonical_runtime.py",
+        "sha256": "ed6e6a76ac390d0141bda3095c4890d21fcd798ba7e97bf1bb07409b9637beca"
+      },
+      "byte_identical": true
+    },
+    {
+      "path": "mechanism/src/runner/frozen/pdpl_frd/losses.py",
+      "research_source": "mechanism_ablation_extension/src/runner/frozen/pdpl_frd/losses.py",
+      "sha256": "a0547abde51e196b31445df2c55e0db6445228d1e27f546613f39df3c46a9c87",
+      "bytes": 4884,
+      "role": "mechanism_frozen_import_dependency",
+      "stored_run_binding": {
+        "bytes": 4884,
+        "path": "src/runner/frozen/pdpl_frd/losses.py",
+        "sha256": "a0547abde51e196b31445df2c55e0db6445228d1e27f546613f39df3c46a9c87"
+      },
+      "byte_identical": true
+    },
+    {
+      "path": "mechanism/src/runner/frozen/pdpl_frd/model.py",
+      "research_source": "mechanism_ablation_extension/src/runner/frozen/pdpl_frd/model.py",
+      "sha256": "879b22834421734994a521c03502e1c9416316c7a82d74f722da5ceae5c2ce9f",
+      "bytes": 7827,
+      "role": "mechanism_frozen_import_dependency",
+      "stored_run_binding": {
+        "bytes": 7827,
+        "path": "src/runner/frozen/pdpl_frd/model.py",
+        "sha256": "879b22834421734994a521c03502e1c9416316c7a82d74f722da5ceae5c2ce9f"
+      },
+      "byte_identical": true
+    },
+    {
+      "path": "mechanism/src/runner/frozen/pdpl_frd/reproducibility.py",
+      "research_source": "mechanism_ablation_extension/src/runner/frozen/pdpl_frd/reproducibility.py",
+      "sha256": "8ba1ed7de44120a67b234632841ea7434a7519ac6fbcf036ed769acf9b459757",
+      "bytes": 3940,
+      "role": "mechanism_frozen_import_dependency",
+      "stored_run_binding": {
+        "bytes": 3940,
+        "path": "src/runner/frozen/pdpl_frd/reproducibility.py",
+        "sha256": "8ba1ed7de44120a67b234632841ea7434a7519ac6fbcf036ed769acf9b459757"
+      },
+      "byte_identical": true
+    },
+    {
+      "path": "mechanism/src/runner/frozen/pdpl_frd/revised_v1_grid_runner.py",
+      "research_source": "mechanism_ablation_extension/src/runner/frozen/pdpl_frd/revised_v1_grid_runner.py",
+      "sha256": "10d49b8c30ae4af23a82d4dce532be9f3d942a10bfa88849e05fca64911e4774",
+      "bytes": 21240,
+      "role": "mechanism_frozen_import_dependency",
+      "stored_run_binding": {
+        "bytes": 21240,
+        "path": "src/runner/frozen/pdpl_frd/revised_v1_grid_runner.py",
+        "sha256": "10d49b8c30ae4af23a82d4dce532be9f3d942a10bfa88849e05fca64911e4774"
+      },
+      "byte_identical": true
+    },
+    {
+      "path": "mechanism/src/runner/frozen/pdpl_frd/revised_v1_math.py",
+      "research_source": "mechanism_ablation_extension/src/runner/frozen/pdpl_frd/revised_v1_math.py",
+      "sha256": "176bd51072d29f7d24537461359ca88a7ea2dfb519c04f7f796e6f30bbc95b50",
+      "bytes": 3972,
+      "role": "mechanism_frozen_import_dependency",
+      "stored_run_binding": {
+        "bytes": 3972,
+        "path": "src/runner/frozen/pdpl_frd/revised_v1_math.py",
+        "sha256": "176bd51072d29f7d24537461359ca88a7ea2dfb519c04f7f796e6f30bbc95b50"
+      },
+      "byte_identical": true
+    },
+    {
+      "path": "auxiliary_m2/code/access_audit.py",
+      "research_source": "experiments/deepseek_extension_execution_20261012/training_adapter_v3/code/access_audit.py",
+      "sha256": "efcb75c7c2e47b130aa9be3892e1a76c82d4b45ddbbbbc91a6da2c51ae1493ff",
+      "bytes": 10182,
+      "role": "executed_protocol_A_auxiliary_source",
+      "stored_run_binding": {
+        "sha256": "efcb75c7c2e47b130aa9be3892e1a76c82d4b45ddbbbbc91a6da2c51ae1493ff",
+        "manifest": "experiments/deepseek_extension_execution_20261012/final_results/M2/llm_training_grid_manifest.json"
+      },
+      "byte_identical": true
+    },
+    {
+      "path": "auxiliary_m2/code/auxiliary.py",
+      "research_source": "experiments/deepseek_extension_execution_20261012/training_adapter_v3/code/auxiliary.py",
+      "sha256": "07520afc7f7837409fa470568b5d7f35c3459f85c4e4b4471ff2aac02a3e5215",
+      "bytes": 7852,
+      "role": "executed_protocol_A_auxiliary_source",
+      "stored_run_binding": {
+        "sha256": "07520afc7f7837409fa470568b5d7f35c3459f85c4e4b4471ff2aac02a3e5215",
+        "manifest": "experiments/deepseek_extension_execution_20261012/final_results/M2/llm_training_grid_manifest.json"
+      },
+      "byte_identical": true
+    },
+    {
+      "path": "auxiliary_m2/code/determinism_gate.py",
+      "research_source": "experiments/deepseek_extension_execution_20261012/training_adapter_v3/code/determinism_gate.py",
+      "sha256": "54d132f7338e31b3e8e87183b8496fdd2dbf45be2f1d9b20fd60ea6f5d0c42dc",
+      "bytes": 22242,
+      "role": "executed_protocol_A_auxiliary_source",
+      "stored_run_binding": {
+        "sha256": "54d132f7338e31b3e8e87183b8496fdd2dbf45be2f1d9b20fd60ea6f5d0c42dc",
+        "manifest": "experiments/deepseek_extension_execution_20261012/final_results/M2/llm_training_grid_manifest.json"
+      },
+      "byte_identical": true
+    },
+    {
+      "path": "auxiliary_m2/code/extension_pair_gate.py",
+      "research_source": "experiments/deepseek_extension_execution_20261012/training_adapter_v3/code/extension_pair_gate.py",
+      "sha256": "417cfd611da9a809e394e29da4e8f8f94534fe9f2f64ca78be3d142b486bf40b",
+      "bytes": 2598,
+      "role": "executed_protocol_A_auxiliary_source",
+      "stored_run_binding": {
+        "sha256": "417cfd611da9a809e394e29da4e8f8f94534fe9f2f64ca78be3d142b486bf40b",
+        "manifest": "experiments/deepseek_extension_execution_20261012/final_results/M2/llm_training_grid_manifest.json"
+      },
+      "byte_identical": true
+    },
+    {
+      "path": "auxiliary_m2/code/extension_queue.py",
+      "research_source": "experiments/deepseek_extension_execution_20261012/training_adapter_v3/code/extension_queue.py",
+      "sha256": "809ae684858a018cf9555416b0cfb593e353dfd0280992bf1581a42e333f782e",
+      "bytes": 3723,
+      "role": "executed_protocol_A_auxiliary_source",
+      "stored_run_binding": {
+        "sha256": "809ae684858a018cf9555416b0cfb593e353dfd0280992bf1581a42e333f782e",
+        "manifest": "experiments/deepseek_extension_execution_20261012/final_results/M2/llm_training_grid_manifest.json"
+      },
+      "byte_identical": true
+    },
+    {
+      "path": "auxiliary_m2/code/extension_worker.py",
+      "research_source": "experiments/deepseek_extension_execution_20261012/training_adapter_v3/code/extension_worker.py",
+      "sha256": "c11960dfed1e978143433f561e1c2e0988ed6785d7ed5e549f39835ef57a4f84",
+      "bytes": 6379,
+      "role": "executed_protocol_A_auxiliary_source",
+      "stored_run_binding": {
+        "sha256": "c11960dfed1e978143433f561e1c2e0988ed6785d7ed5e549f39835ef57a4f84",
+        "manifest": "experiments/deepseek_extension_execution_20261012/final_results/M2/llm_training_grid_manifest.json"
+      },
+      "byte_identical": true
+    },
+    {
+      "path": "auxiliary_m2/code/m2_access_audit.py",
+      "research_source": "experiments/deepseek_extension_execution_20261012/training_adapter_v3/code/m2_access_audit.py",
+      "sha256": "65aed89ab478c8d1051253d3fca16ceb77a174f5275c91285acd38f94286fdc8",
+      "bytes": 1623,
+      "role": "executed_protocol_A_auxiliary_source",
+      "stored_run_binding": {
+        "sha256": "65aed89ab478c8d1051253d3fca16ceb77a174f5275c91285acd38f94286fdc8",
+        "manifest": "experiments/deepseek_extension_execution_20261012/final_results/M2/llm_training_grid_manifest.json"
+      },
+      "byte_identical": true
+    },
+    {
+      "path": "auxiliary_m2/code/m2_formal_test.py",
+      "research_source": "experiments/deepseek_extension_execution_20261012/training_adapter_v3/code/m2_formal_test.py",
+      "sha256": "80a8b699dbdf617573e06056419c8ab2c6a70daf6b0c4b71b0ccc6e01a0aa530",
+      "bytes": 25175,
+      "role": "executed_protocol_A_auxiliary_source",
+      "stored_run_binding": {
+        "sha256": "80a8b699dbdf617573e06056419c8ab2c6a70daf6b0c4b71b0ccc6e01a0aa530",
+        "manifest": "experiments/deepseek_extension_execution_20261012/final_results/M2/llm_training_grid_manifest.json"
+      },
+      "byte_identical": true
+    },
+    {
+      "path": "auxiliary_m2/code/setfit_access_audit.py",
+      "research_source": "experiments/deepseek_extension_execution_20261012/training_adapter_v3/code/setfit_access_audit.py",
+      "sha256": "36946c55379a7628ac808d58105817e53ba4dcebe89b2b33d11b06e8f341b02e",
+      "bytes": 3624,
+      "role": "executed_protocol_A_auxiliary_source",
+      "stored_run_binding": {
+        "sha256": "36946c55379a7628ac808d58105817e53ba4dcebe89b2b33d11b06e8f341b02e",
+        "manifest": "experiments/deepseek_extension_execution_20261012/final_results/M2/llm_training_grid_manifest.json"
+      },
+      "byte_identical": true
+    },
+    {
+      "path": "auxiliary_m2/code/stage_io.py",
+      "research_source": "experiments/deepseek_extension_execution_20261012/training_adapter_v3/code/stage_io.py",
+      "sha256": "0a91f76ce440ef650d1064710491e2557011a85636f7fdbfa375b50057dff3b1",
+      "bytes": 3037,
+      "role": "executed_protocol_A_auxiliary_source",
+      "stored_run_binding": {
+        "sha256": "0a91f76ce440ef650d1064710491e2557011a85636f7fdbfa375b50057dff3b1",
+        "manifest": "experiments/deepseek_extension_execution_20261012/final_results/M2/llm_training_grid_manifest.json"
+      },
+      "byte_identical": true
+    },
+    {
+      "path": "auxiliary_m2/code/train_runner.py",
+      "research_source": "experiments/deepseek_extension_execution_20261012/training_adapter_v3/code/train_runner.py",
+      "sha256": "c3a491c725826e92d2c05c15b1df77c1c6e447d61e1978c01ddd7d768febdec4",
+      "bytes": 15376,
+      "role": "executed_protocol_A_auxiliary_source",
+      "stored_run_binding": {
+        "sha256": "c3a491c725826e92d2c05c15b1df77c1c6e447d61e1978c01ddd7d768febdec4",
+        "manifest": "experiments/deepseek_extension_execution_20261012/final_results/M2/llm_training_grid_manifest.json"
+      },
+      "byte_identical": true
+    },
+    {
+      "path": "auxiliary_m2/frozen_core/pdpl_frd/__init__.py",
+      "research_source": "experiments/deepseek_extension_execution_20261012/training_adapter_v3/frozen_core/pdpl_frd/__init__.py",
+      "sha256": "f613cd62818c4081213cb1e306756da5dc3dc0941e1c65872132736436b729b6",
+      "bytes": 101,
+      "role": "executed_protocol_A_auxiliary_source",
+      "stored_run_binding": {
+        "sha256": "f613cd62818c4081213cb1e306756da5dc3dc0941e1c65872132736436b729b6",
+        "manifest": "experiments/deepseek_extension_execution_20261012/final_results/M2/llm_training_grid_manifest.json"
+      },
+      "byte_identical": true
+    },
+    {
+      "path": "auxiliary_m2/frozen_core/pdpl_frd/canonical_a_a3.py",
+      "research_source": "experiments/deepseek_extension_execution_20261012/training_adapter_v3/frozen_core/pdpl_frd/canonical_a_a3.py",
+      "sha256": "b1ce913b7cbe55a20dcd1f7421c5ec073ef7fa2ac97129eecbe6fbee05204902",
+      "bytes": 20575,
+      "role": "executed_protocol_A_auxiliary_source",
+      "stored_run_binding": {
+        "sha256": "b1ce913b7cbe55a20dcd1f7421c5ec073ef7fa2ac97129eecbe6fbee05204902",
+        "manifest": "experiments/deepseek_extension_execution_20261012/final_results/M2/llm_training_grid_manifest.json"
+      },
+      "byte_identical": true
+    },
+    {
+      "path": "auxiliary_m2/frozen_core/pdpl_frd/canonical_data.py",
+      "research_source": "experiments/deepseek_extension_execution_20261012/training_adapter_v3/frozen_core/pdpl_frd/canonical_data.py",
+      "sha256": "12dfe1033de5bd3dfe2b98f53991a73aaea6459a2f0a98c024205c2e762d8eda",
+      "bytes": 12197,
+      "role": "executed_protocol_A_auxiliary_source",
+      "stored_run_binding": {
+        "sha256": "12dfe1033de5bd3dfe2b98f53991a73aaea6459a2f0a98c024205c2e762d8eda",
+        "manifest": "experiments/deepseek_extension_execution_20261012/final_results/M2/llm_training_grid_manifest.json"
+      },
+      "byte_identical": true
+    },
+    {
+      "path": "auxiliary_m2/frozen_core/pdpl_frd/canonical_evaluation.py",
+      "research_source": "experiments/deepseek_extension_execution_20261012/training_adapter_v3/frozen_core/pdpl_frd/canonical_evaluation.py",
+      "sha256": "ee0754d9959f4c80eeededc4c085e3638feea17abaf4e634f34fcc3fb11312cd",
+      "bytes": 3306,
+      "role": "executed_protocol_A_auxiliary_source",
+      "stored_run_binding": {
+        "sha256": "ee0754d9959f4c80eeededc4c085e3638feea17abaf4e634f34fcc3fb11312cd",
+        "manifest": "experiments/deepseek_extension_execution_20261012/final_results/M2/llm_training_grid_manifest.json"
+      },
+      "byte_identical": true
+    },
+    {
+      "path": "auxiliary_m2/frozen_core/pdpl_frd/canonical_math.py",
+      "research_source": "experiments/deepseek_extension_execution_20261012/training_adapter_v3/frozen_core/pdpl_frd/canonical_math.py",
+      "sha256": "a466acb8c640eff200a9f8db8c2b68bff3deba29cacfed3dec17a8da3a4949aa",
+      "bytes": 9084,
+      "role": "executed_protocol_A_auxiliary_source",
+      "stored_run_binding": {
+        "sha256": "a466acb8c640eff200a9f8db8c2b68bff3deba29cacfed3dec17a8da3a4949aa",
+        "manifest": "experiments/deepseek_extension_execution_20261012/final_results/M2/llm_training_grid_manifest.json"
+      },
+      "byte_identical": true
+    },
+    {
+      "path": "auxiliary_m2/frozen_core/pdpl_frd/canonical_runner.py",
+      "research_source": "experiments/deepseek_extension_execution_20261012/training_adapter_v3/frozen_core/pdpl_frd/canonical_runner.py",
+      "sha256": "ecab7696be0891845675d7bd4d5097ec8ed17aabe04fe3234d018a0225d62bc2",
+      "bytes": 28476,
+      "role": "executed_protocol_A_auxiliary_source",
+      "stored_run_binding": {
+        "sha256": "ecab7696be0891845675d7bd4d5097ec8ed17aabe04fe3234d018a0225d62bc2",
+        "manifest": "experiments/deepseek_extension_execution_20261012/final_results/M2/llm_training_grid_manifest.json"
+      },
+      "byte_identical": true
+    },
+    {
+      "path": "auxiliary_m2/frozen_core/pdpl_frd/canonical_runtime.py",
+      "research_source": "experiments/deepseek_extension_execution_20261012/training_adapter_v3/frozen_core/pdpl_frd/canonical_runtime.py",
+      "sha256": "ed6e6a76ac390d0141bda3095c4890d21fcd798ba7e97bf1bb07409b9637beca",
+      "bytes": 6490,
+      "role": "executed_protocol_A_auxiliary_source",
+      "stored_run_binding": {
+        "sha256": "ed6e6a76ac390d0141bda3095c4890d21fcd798ba7e97bf1bb07409b9637beca",
+        "manifest": "experiments/deepseek_extension_execution_20261012/final_results/M2/llm_training_grid_manifest.json"
+      },
+      "byte_identical": true
+    },
+    {
+      "path": "auxiliary_m2/frozen_core/pdpl_frd/losses.py",
+      "research_source": "experiments/deepseek_extension_execution_20261012/training_adapter_v3/frozen_core/pdpl_frd/losses.py",
+      "sha256": "a0547abde51e196b31445df2c55e0db6445228d1e27f546613f39df3c46a9c87",
+      "bytes": 4884,
+      "role": "executed_protocol_A_auxiliary_source",
+      "stored_run_binding": {
+        "sha256": "a0547abde51e196b31445df2c55e0db6445228d1e27f546613f39df3c46a9c87",
+        "manifest": "experiments/deepseek_extension_execution_20261012/final_results/M2/llm_training_grid_manifest.json"
+      },
+      "byte_identical": true
+    },
+    {
+      "path": "auxiliary_m2/frozen_core/pdpl_frd/model.py",
+      "research_source": "experiments/deepseek_extension_execution_20261012/training_adapter_v3/frozen_core/pdpl_frd/model.py",
+      "sha256": "879b22834421734994a521c03502e1c9416316c7a82d74f722da5ceae5c2ce9f",
+      "bytes": 7827,
+      "role": "executed_protocol_A_auxiliary_source",
+      "stored_run_binding": {
+        "sha256": "879b22834421734994a521c03502e1c9416316c7a82d74f722da5ceae5c2ce9f",
+        "manifest": "experiments/deepseek_extension_execution_20261012/final_results/M2/llm_training_grid_manifest.json"
+      },
+      "byte_identical": true
+    },
+    {
+      "path": "auxiliary_m2/frozen_core/pdpl_frd/reproducibility.py",
+      "research_source": "experiments/deepseek_extension_execution_20261012/training_adapter_v3/frozen_core/pdpl_frd/reproducibility.py",
+      "sha256": "8ba1ed7de44120a67b234632841ea7434a7519ac6fbcf036ed769acf9b459757",
+      "bytes": 3940,
+      "role": "executed_protocol_A_auxiliary_source",
+      "stored_run_binding": {
+        "sha256": "8ba1ed7de44120a67b234632841ea7434a7519ac6fbcf036ed769acf9b459757",
+        "manifest": "experiments/deepseek_extension_execution_20261012/final_results/M2/llm_training_grid_manifest.json"
+      },
+      "byte_identical": true
+    },
+    {
+      "path": "auxiliary_m3/code/access_audit.py",
+      "research_source": "experiments/deepseek_extension_execution_20261012/final_results/M3/code/access_audit.py",
+      "sha256": "efcb75c7c2e47b130aa9be3892e1a76c82d4b45ddbbbbc91a6da2c51ae1493ff",
+      "bytes": 10182,
+      "role": "executed_protocol_A_auxiliary_source",
+      "stored_run_binding": {
+        "sha256": "efcb75c7c2e47b130aa9be3892e1a76c82d4b45ddbbbbc91a6da2c51ae1493ff",
+        "manifest": "experiments/deepseek_extension_execution_20261012/final_results/M3/llm_training_grid_manifest.json"
+      },
+      "byte_identical": true
+    },
+    {
+      "path": "auxiliary_m3/code/auxiliary.py",
+      "research_source": "experiments/deepseek_extension_execution_20261012/final_results/M3/code/auxiliary.py",
+      "sha256": "07520afc7f7837409fa470568b5d7f35c3459f85c4e4b4471ff2aac02a3e5215",
+      "bytes": 7852,
+      "role": "executed_protocol_A_auxiliary_source",
+      "stored_run_binding": {
+        "sha256": "07520afc7f7837409fa470568b5d7f35c3459f85c4e4b4471ff2aac02a3e5215",
+        "manifest": "experiments/deepseek_extension_execution_20261012/final_results/M3/llm_training_grid_manifest.json"
+      },
+      "byte_identical": true
+    },
+    {
+      "path": "auxiliary_m3/code/cue_inputs.py",
+      "research_source": "experiments/deepseek_extension_execution_20261012/final_results/M3/code/cue_inputs.py",
+      "sha256": "246ede51b45e59c79ce900b601ff7a35eda0fe4447d6b9f10879555bbe083072",
+      "bytes": 3530,
+      "role": "executed_protocol_A_auxiliary_source",
+      "stored_run_binding": {
+        "sha256": "246ede51b45e59c79ce900b601ff7a35eda0fe4447d6b9f10879555bbe083072",
+        "manifest": "experiments/deepseek_extension_execution_20261012/final_results/M3/llm_training_grid_manifest.json"
+      },
+      "byte_identical": true
+    },
+    {
+      "path": "auxiliary_m3/code/determinism_gate.py",
+      "research_source": "experiments/deepseek_extension_execution_20261012/final_results/M3/code/determinism_gate.py",
+      "sha256": "54d132f7338e31b3e8e87183b8496fdd2dbf45be2f1d9b20fd60ea6f5d0c42dc",
+      "bytes": 22242,
+      "role": "executed_protocol_A_auxiliary_source",
+      "stored_run_binding": {
+        "sha256": "54d132f7338e31b3e8e87183b8496fdd2dbf45be2f1d9b20fd60ea6f5d0c42dc",
+        "manifest": "experiments/deepseek_extension_execution_20261012/final_results/M3/llm_training_grid_manifest.json"
+      },
+      "byte_identical": true
+    },
+    {
+      "path": "auxiliary_m3/code/extension_pair_gate.py",
+      "research_source": "experiments/deepseek_extension_execution_20261012/final_results/M3/code/extension_pair_gate.py",
+      "sha256": "8e0bcf4f2f9e2463f502d811d329054537663255929df87b503cd882b0429ef6",
+      "bytes": 2598,
+      "role": "executed_protocol_A_auxiliary_source",
+      "stored_run_binding": {
+        "sha256": "8e0bcf4f2f9e2463f502d811d329054537663255929df87b503cd882b0429ef6",
+        "manifest": "experiments/deepseek_extension_execution_20261012/final_results/M3/llm_training_grid_manifest.json"
+      },
+      "byte_identical": true
+    },
+    {
+      "path": "auxiliary_m3/code/extension_queue.py",
+      "research_source": "experiments/deepseek_extension_execution_20261012/final_results/M3/code/extension_queue.py",
+      "sha256": "e77ac2bb3f2e37ae574a2a8acacea27eade67cdfd9e33b875daff2096a554813",
+      "bytes": 5144,
+      "role": "executed_protocol_A_auxiliary_source",
+      "stored_run_binding": {
+        "sha256": "e77ac2bb3f2e37ae574a2a8acacea27eade67cdfd9e33b875daff2096a554813",
+        "manifest": "experiments/deepseek_extension_execution_20261012/final_results/M3/llm_training_grid_manifest.json"
+      },
+      "byte_identical": true
+    },
+    {
+      "path": "auxiliary_m3/code/extension_worker.py",
+      "research_source": "experiments/deepseek_extension_execution_20261012/final_results/M3/code/extension_worker.py",
+      "sha256": "70dc1cd70f4308e3e18c2569f0aed8d7dc641730f5f8789036a28fd8db17ebdf",
+      "bytes": 6386,
+      "role": "executed_protocol_A_auxiliary_source",
+      "stored_run_binding": {
+        "sha256": "70dc1cd70f4308e3e18c2569f0aed8d7dc641730f5f8789036a28fd8db17ebdf",
+        "manifest": "experiments/deepseek_extension_execution_20261012/final_results/M3/llm_training_grid_manifest.json"
+      },
+      "byte_identical": true
+    },
+    {
+      "path": "auxiliary_m3/code/m2_access_audit.py",
+      "research_source": "experiments/deepseek_extension_execution_20261012/final_results/M3/code/m2_access_audit.py",
+      "sha256": "65aed89ab478c8d1051253d3fca16ceb77a174f5275c91285acd38f94286fdc8",
+      "bytes": 1623,
+      "role": "executed_protocol_A_auxiliary_source",
+      "stored_run_binding": {
+        "sha256": "65aed89ab478c8d1051253d3fca16ceb77a174f5275c91285acd38f94286fdc8",
+        "manifest": "experiments/deepseek_extension_execution_20261012/final_results/M3/llm_training_grid_manifest.json"
+      },
+      "byte_identical": true
+    },
+    {
+      "path": "auxiliary_m3/code/m3_formal_test.py",
+      "research_source": "experiments/deepseek_extension_execution_20261012/final_results/M3/code/m3_formal_test.py",
+      "sha256": "c3375391d3c8b5029a161b067d83f78bfae437036929b62b7a5559ae408cd437",
+      "bytes": 27324,
+      "role": "executed_protocol_A_auxiliary_source",
+      "stored_run_binding": {
+        "sha256": "c3375391d3c8b5029a161b067d83f78bfae437036929b62b7a5559ae408cd437",
+        "manifest": "experiments/deepseek_extension_execution_20261012/final_results/M3/llm_training_grid_manifest.json"
+      },
+      "byte_identical": true
+    },
+    {
+      "path": "auxiliary_m3/code/setfit_access_audit.py",
+      "research_source": "experiments/deepseek_extension_execution_20261012/final_results/M3/code/setfit_access_audit.py",
+      "sha256": "36946c55379a7628ac808d58105817e53ba4dcebe89b2b33d11b06e8f341b02e",
+      "bytes": 3624,
+      "role": "executed_protocol_A_auxiliary_source",
+      "stored_run_binding": {
+        "sha256": "36946c55379a7628ac808d58105817e53ba4dcebe89b2b33d11b06e8f341b02e",
+        "manifest": "experiments/deepseek_extension_execution_20261012/final_results/M3/llm_training_grid_manifest.json"
+      },
+      "byte_identical": true
+    },
+    {
+      "path": "auxiliary_m3/code/stage_io.py",
+      "research_source": "experiments/deepseek_extension_execution_20261012/final_results/M3/code/stage_io.py",
+      "sha256": "40bc29b0ac8cac797a453b29d8d5d9e99e967950642a3e170d5edbd306318114",
+      "bytes": 3037,
+      "role": "executed_protocol_A_auxiliary_source",
+      "stored_run_binding": {
+        "sha256": "40bc29b0ac8cac797a453b29d8d5d9e99e967950642a3e170d5edbd306318114",
+        "manifest": "experiments/deepseek_extension_execution_20261012/final_results/M3/llm_training_grid_manifest.json"
+      },
+      "byte_identical": true
+    },
+    {
+      "path": "auxiliary_m3/code/train_runner.py",
+      "research_source": "experiments/deepseek_extension_execution_20261012/final_results/M3/code/train_runner.py",
+      "sha256": "c3a491c725826e92d2c05c15b1df77c1c6e447d61e1978c01ddd7d768febdec4",
+      "bytes": 15376,
+      "role": "executed_protocol_A_auxiliary_source",
+      "stored_run_binding": {
+        "sha256": "c3a491c725826e92d2c05c15b1df77c1c6e447d61e1978c01ddd7d768febdec4",
+        "manifest": "experiments/deepseek_extension_execution_20261012/final_results/M3/llm_training_grid_manifest.json"
+      },
+      "byte_identical": true
+    },
+    {
+      "path": "auxiliary_m3/frozen_core/pdpl_frd/__init__.py",
+      "research_source": "experiments/deepseek_extension_execution_20261012/final_results/M3/frozen_core/pdpl_frd/__init__.py",
+      "sha256": "f613cd62818c4081213cb1e306756da5dc3dc0941e1c65872132736436b729b6",
+      "bytes": 101,
+      "role": "executed_protocol_A_auxiliary_source",
+      "stored_run_binding": {
+        "sha256": "f613cd62818c4081213cb1e306756da5dc3dc0941e1c65872132736436b729b6",
+        "manifest": "experiments/deepseek_extension_execution_20261012/final_results/M3/llm_training_grid_manifest.json"
+      },
+      "byte_identical": true
+    },
+    {
+      "path": "auxiliary_m3/frozen_core/pdpl_frd/canonical_a_a3.py",
+      "research_source": "experiments/deepseek_extension_execution_20261012/final_results/M3/frozen_core/pdpl_frd/canonical_a_a3.py",
+      "sha256": "b1ce913b7cbe55a20dcd1f7421c5ec073ef7fa2ac97129eecbe6fbee05204902",
+      "bytes": 20575,
+      "role": "executed_protocol_A_auxiliary_source",
+      "stored_run_binding": {
+        "sha256": "b1ce913b7cbe55a20dcd1f7421c5ec073ef7fa2ac97129eecbe6fbee05204902",
+        "manifest": "experiments/deepseek_extension_execution_20261012/final_results/M3/llm_training_grid_manifest.json"
+      },
+      "byte_identical": true
+    },
+    {
+      "path": "auxiliary_m3/frozen_core/pdpl_frd/canonical_data.py",
+      "research_source": "experiments/deepseek_extension_execution_20261012/final_results/M3/frozen_core/pdpl_frd/canonical_data.py",
+      "sha256": "12dfe1033de5bd3dfe2b98f53991a73aaea6459a2f0a98c024205c2e762d8eda",
+      "bytes": 12197,
+      "role": "executed_protocol_A_auxiliary_source",
+      "stored_run_binding": {
+        "sha256": "12dfe1033de5bd3dfe2b98f53991a73aaea6459a2f0a98c024205c2e762d8eda",
+        "manifest": "experiments/deepseek_extension_execution_20261012/final_results/M3/llm_training_grid_manifest.json"
+      },
+      "byte_identical": true
+    },
+    {
+      "path": "auxiliary_m3/frozen_core/pdpl_frd/canonical_evaluation.py",
+      "research_source": "experiments/deepseek_extension_execution_20261012/final_results/M3/frozen_core/pdpl_frd/canonical_evaluation.py",
+      "sha256": "ee0754d9959f4c80eeededc4c085e3638feea17abaf4e634f34fcc3fb11312cd",
+      "bytes": 3306,
+      "role": "executed_protocol_A_auxiliary_source",
+      "stored_run_binding": {
+        "sha256": "ee0754d9959f4c80eeededc4c085e3638feea17abaf4e634f34fcc3fb11312cd",
+        "manifest": "experiments/deepseek_extension_execution_20261012/final_results/M3/llm_training_grid_manifest.json"
+      },
+      "byte_identical": true
+    },
+    {
+      "path": "auxiliary_m3/frozen_core/pdpl_frd/canonical_math.py",
+      "research_source": "experiments/deepseek_extension_execution_20261012/final_results/M3/frozen_core/pdpl_frd/canonical_math.py",
+      "sha256": "a466acb8c640eff200a9f8db8c2b68bff3deba29cacfed3dec17a8da3a4949aa",
+      "bytes": 9084,
+      "role": "executed_protocol_A_auxiliary_source",
+      "stored_run_binding": {
+        "sha256": "a466acb8c640eff200a9f8db8c2b68bff3deba29cacfed3dec17a8da3a4949aa",
+        "manifest": "experiments/deepseek_extension_execution_20261012/final_results/M3/llm_training_grid_manifest.json"
+      },
+      "byte_identical": true
+    },
+    {
+      "path": "auxiliary_m3/frozen_core/pdpl_frd/canonical_runner.py",
+      "research_source": "experiments/deepseek_extension_execution_20261012/final_results/M3/frozen_core/pdpl_frd/canonical_runner.py",
+      "sha256": "ecab7696be0891845675d7bd4d5097ec8ed17aabe04fe3234d018a0225d62bc2",
+      "bytes": 28476,
+      "role": "executed_protocol_A_auxiliary_source",
+      "stored_run_binding": {
+        "sha256": "ecab7696be0891845675d7bd4d5097ec8ed17aabe04fe3234d018a0225d62bc2",
+        "manifest": "experiments/deepseek_extension_execution_20261012/final_results/M3/llm_training_grid_manifest.json"
+      },
+      "byte_identical": true
+    },
+    {
+      "path": "auxiliary_m3/frozen_core/pdpl_frd/canonical_runtime.py",
+      "research_source": "experiments/deepseek_extension_execution_20261012/final_results/M3/frozen_core/pdpl_frd/canonical_runtime.py",
+      "sha256": "ed6e6a76ac390d0141bda3095c4890d21fcd798ba7e97bf1bb07409b9637beca",
+      "bytes": 6490,
+      "role": "executed_protocol_A_auxiliary_source",
+      "stored_run_binding": {
+        "sha256": "ed6e6a76ac390d0141bda3095c4890d21fcd798ba7e97bf1bb07409b9637beca",
+        "manifest": "experiments/deepseek_extension_execution_20261012/final_results/M3/llm_training_grid_manifest.json"
+      },
+      "byte_identical": true
+    },
+    {
+      "path": "auxiliary_m3/frozen_core/pdpl_frd/losses.py",
+      "research_source": "experiments/deepseek_extension_execution_20261012/final_results/M3/frozen_core/pdpl_frd/losses.py",
+      "sha256": "a0547abde51e196b31445df2c55e0db6445228d1e27f546613f39df3c46a9c87",
+      "bytes": 4884,
+      "role": "executed_protocol_A_auxiliary_source",
+      "stored_run_binding": {
+        "sha256": "a0547abde51e196b31445df2c55e0db6445228d1e27f546613f39df3c46a9c87",
+        "manifest": "experiments/deepseek_extension_execution_20261012/final_results/M3/llm_training_grid_manifest.json"
+      },
+      "byte_identical": true
+    },
+    {
+      "path": "auxiliary_m3/frozen_core/pdpl_frd/model.py",
+      "research_source": "experiments/deepseek_extension_execution_20261012/final_results/M3/frozen_core/pdpl_frd/model.py",
+      "sha256": "879b22834421734994a521c03502e1c9416316c7a82d74f722da5ceae5c2ce9f",
+      "bytes": 7827,
+      "role": "executed_protocol_A_auxiliary_source",
+      "stored_run_binding": {
+        "sha256": "879b22834421734994a521c03502e1c9416316c7a82d74f722da5ceae5c2ce9f",
+        "manifest": "experiments/deepseek_extension_execution_20261012/final_results/M3/llm_training_grid_manifest.json"
+      },
+      "byte_identical": true
+    },
+    {
+      "path": "auxiliary_m3/frozen_core/pdpl_frd/reproducibility.py",
+      "research_source": "experiments/deepseek_extension_execution_20261012/final_results/M3/frozen_core/pdpl_frd/reproducibility.py",
+      "sha256": "8ba1ed7de44120a67b234632841ea7434a7519ac6fbcf036ed769acf9b459757",
+      "bytes": 3940,
+      "role": "executed_protocol_A_auxiliary_source",
+      "stored_run_binding": {
+        "sha256": "8ba1ed7de44120a67b234632841ea7434a7519ac6fbcf036ed769acf9b459757",
+        "manifest": "experiments/deepseek_extension_execution_20261012/final_results/M3/llm_training_grid_manifest.json"
+      },
+      "byte_identical": true
+    },
+    {
+      "path": "llm/api_adapter/api_generate.py",
+      "research_source": "experiments/deepseek_extension_execution_20261012/final_results/api_adapter/api_generate.py",
+      "sha256": "4d14dde75462acea894337126add71ea22ea851e25d3a1f0e9008b8d9bf4b74a",
+      "bytes": 19476,
+      "role": "executed_LLM_renderer_acceptance_or_frozen_dependency",
+      "stored_run_binding": null,
+      "byte_identical": true
+    },
+    {
+      "path": "llm/api_adapter/frozen_sources.json",
+      "research_source": "experiments/deepseek_extension_execution_20261012/final_results/api_adapter/frozen_sources.json",
+      "sha256": "25c184a9682afbdd7b5dbfdcc5db7be1c83f4bf633120c02ce9a31e3e1d55a2f",
+      "bytes": 2744,
+      "role": "executed_LLM_renderer_acceptance_or_frozen_dependency",
+      "stored_run_binding": null,
+      "byte_identical": true
+    },
+    {
+      "path": "llm/api_adapter/prompts/cue_system.txt",
+      "research_source": "experiments/deepseek_extension_execution_20261012/final_results/api_adapter/prompts/cue_system.txt",
+      "sha256": "f669fee95231b69b6ba8adfd2abd151cd1b36b2d720b507b17787f16e594b9a0",
+      "bytes": 2599,
+      "role": "executed_LLM_renderer_acceptance_or_frozen_dependency",
+      "stored_run_binding": null,
+      "byte_identical": true
+    },
+    {
+      "path": "llm/api_adapter/prompts/cue_schema.json",
+      "research_source": "experiments/deepseek_extension_execution_20261012/final_results/api_adapter/prompts/cue_schema.json",
+      "sha256": "d82c19bc434d1a4ff3e08882fb3eedfe11b59e24fa3605df91fbce9cd3766ff9",
+      "bytes": 1153,
+      "role": "executed_LLM_renderer_acceptance_or_frozen_dependency",
+      "stored_run_binding": null,
+      "byte_identical": true
+    },
+    {
+      "path": "llm/api_adapter/prompts/zero_shot_system.txt",
+      "research_source": "experiments/deepseek_extension_execution_20261012/final_results/api_adapter/prompts/zero_shot_system.txt",
+      "sha256": "0064fb9ef941c2747e46e3fb21c093492fee14250ddc36850e1b3f43c06f603d",
+      "bytes": 988,
+      "role": "executed_LLM_renderer_acceptance_or_frozen_dependency",
+      "stored_run_binding": null,
+      "byte_identical": true
+    },
+    {
+      "path": "llm/api_adapter/prompts/zero_shot_schema.json",
+      "research_source": "experiments/deepseek_extension_execution_20261012/final_results/api_adapter/prompts/zero_shot_schema.json",
+      "sha256": "14f76a2974e6c32df6822734532b5344b0e617da8b6217f404a5af6e0cb7efe6",
+      "bytes": 273,
+      "role": "executed_LLM_renderer_acceptance_or_frozen_dependency",
+      "stored_run_binding": null,
+      "byte_identical": true
+    },
+    {
+      "path": "llm/api_adapter/prompts/fewshot_system_v1.txt",
+      "research_source": "experiments/deepseek_extension_execution_20261012/final_results/api_adapter/prompts/fewshot_system_v1.txt",
+      "sha256": "dbf9bc1099b51ff0feb8613961f6ade041f793fbdd6398c9fad68563f3bd96b5",
+      "bytes": 1270,
+      "role": "executed_LLM_renderer_acceptance_or_frozen_dependency",
+      "stored_run_binding": null,
+      "byte_identical": true
+    },
+    {
+      "path": "llm/api_adapter/frozen/response_acceptance.py",
+      "research_source": "experiments/deepseek_extension_execution_20261012/final_results/api_adapter/frozen/response_acceptance.py",
+      "sha256": "53c6395ece7f73308d7d013172de9a776b86c5adac8b1e8c3d184fe19139963d",
+      "bytes": 9762,
+      "role": "executed_LLM_renderer_acceptance_or_frozen_dependency",
+      "stored_run_binding": null,
+      "byte_identical": true
+    },
+    {
+      "path": "llm/api_adapter/frozen/deepseek_flash_capability_preflight_r1_20260921/flash_preflight.py",
+      "research_source": "experiments/deepseek_extension_execution_20261012/final_results/api_adapter/frozen/deepseek_flash_capability_preflight_r1_20260921/flash_preflight.py",
+      "sha256": "3acb8261fd00b8222f2d78301241152f8853ef0885e5f4206aed4d0739d66f11",
+      "bytes": 17113,
+      "role": "executed_LLM_renderer_acceptance_or_frozen_dependency",
+      "stored_run_binding": null,
+      "byte_identical": true
+    },
+    {
+      "path": "llm/api_adapter/frozen/deepseek_generator_capability_preflight_r1/deepseek_preflight.py",
+      "research_source": "experiments/deepseek_extension_execution_20261012/final_results/api_adapter/frozen/deepseek_generator_capability_preflight_r1/deepseek_preflight.py",
+      "sha256": "c954ac3177940fa8c55220184a6c5e1a35c347b3001e908cdbd417f2ed918e72",
+      "bytes": 11075,
+      "role": "executed_LLM_renderer_acceptance_or_frozen_dependency",
+      "stored_run_binding": null,
+      "byte_identical": true
+    },
+    {
+      "path": "llm/api_adapter/frozen/llm_generator_capability_preflight_r2/synthetic_preflight.py",
+      "research_source": "experiments/deepseek_extension_execution_20261012/final_results/api_adapter/frozen/llm_generator_capability_preflight_r2/synthetic_preflight.py",
+      "sha256": "33f167a5178ea26f347262e62f0a5075430a076bcb572404561ef0959c3c903a",
+      "bytes": 15864,
+      "role": "executed_LLM_renderer_acceptance_or_frozen_dependency",
+      "stored_run_binding": null,
+      "byte_identical": true
+    },
+    {
+      "path": "llm/continuous/production_api.py",
+      "research_source": "experiments/deepseek_extension_execution_20261012/final_results/continuous_20261013/production_api.py",
+      "sha256": "6755a3b048519b4791225708270da022fbb2fa95b4f8430a44adba280c630f1b",
+      "bytes": 29384,
+      "role": "executed_concurrent_generation_runtime",
+      "stored_run_binding": null,
+      "byte_identical": true
+    },
+    {
+      "path": "llm/continuous/production_core.py",
+      "research_source": "experiments/deepseek_extension_execution_20261012/final_results/continuous_20261013/production_core.py",
+      "sha256": "4ffe00a0812458958ee66c61b3f4f2eef231ed394b2aac552c2a2738f07696b7",
+      "bytes": 53915,
+      "role": "executed_concurrent_generation_runtime",
+      "stored_run_binding": null,
+      "byte_identical": true
+    },
+    {
+      "path": "llm/continuous/budget_concurrency_control.py",
+      "research_source": "experiments/deepseek_extension_execution_20261012/final_results/continuous_20261013/budget_concurrency_control.py",
+      "sha256": "6fb26ca35d7cd404c216c57e813ce318de276803672799f7ea49585281026ed1",
+      "bytes": 11494,
+      "role": "executed_concurrent_generation_runtime",
+      "stored_run_binding": null,
+      "byte_identical": true
+    },
+    {
+      "path": "llm/evaluation/direct_llm_evaluation.py",
+      "research_source": "experiments/deepseek_extension_execution_20261012/llm_evaluation/direct_llm_evaluation.py",
+      "sha256": "9260bcc7400c9fb7e1246992b978f07c9ed9359bc64bae916080cea4bec8a7e5",
+      "bytes": 12029,
+      "role": "frozen_LLM_evaluation_source",
+      "stored_run_binding": null,
+      "byte_identical": true
+    },
+    {
+      "path": "llm/evaluation/frozen_probability_rule.py",
+      "research_source": "experiments/deepseek_extension_execution_20261012/llm_evaluation/frozen_probability_rule.py",
+      "sha256": "ebc2619a3d0f00877becf2fc98ec1b7f84cb041bb482bcc6443179a6e85192f5",
+      "bytes": 2528,
+      "role": "frozen_LLM_evaluation_source",
+      "stored_run_binding": null,
+      "byte_identical": true
+    },
+    {
+      "path": "llm/evaluation/m3_formal_test.py",
+      "research_source": "experiments/deepseek_extension_execution_20261012/llm_evaluation/m3_formal_test.py",
+      "sha256": "c3375391d3c8b5029a161b067d83f78bfae437036929b62b7a5559ae408cd437",
+      "bytes": 27324,
+      "role": "frozen_LLM_evaluation_source",
+      "stored_run_binding": null,
+      "byte_identical": true
+    },
+    {
+      "path": "llm/fewshot/build_llm_plan.py",
+      "research_source": "experiments/reviewer_supplement_execution_20261011/llm_plans/build_llm_plan.py",
+      "sha256": "7d627b8e250acef268ffa702ddcb20e05aacb5852b08b5ad3dac737156bf41b0",
+      "bytes": 18891,
+      "role": "historical_fixed_example_selection_builder_with_local_path_assumptions",
+      "stored_run_binding": null,
+      "byte_identical": true
+    },
+    {
+      "path": "llm/evaluation/m2_formal_test.py",
+      "research_source": "experiments/deepseek_extension_execution_20261012/evaluation_adapter/m2_formal_test.py",
+      "sha256": "80a8b699dbdf617573e06056419c8ab2c6a70daf6b0c4b71b0ccc6e01a0aa530",
+      "bytes": 25175,
+      "role": "historical_evaluation_source_with_explicit_external_bindings",
+      "stored_run_binding": null,
+      "byte_identical": true
+    },
+    {
+      "path": "usb/evaluation/supplement_test.py",
+      "research_source": "experiments/reviewer_supplement_execution_20261011/deployment/package/runtime/supplement_test.py",
+      "sha256": "b16bf35d102b45b977f271d0219a9ba84592c764b0546fc947802ba3adff1629",
+      "bytes": 30858,
+      "role": "historical_evaluation_source_with_explicit_external_bindings",
+      "stored_run_binding": null,
+      "byte_identical": true
+    },
+    {
+      "path": "usb/evaluation/supplement_repro.py",
+      "research_source": "experiments/reviewer_supplement_execution_20261011/deployment/package/runtime/supplement_repro.py",
+      "sha256": "7988afa37018dcd220fdefc6c56145ea70306f72fd0bb15ec86bd552d2c776b5",
+      "bytes": 25926,
+      "role": "historical_evaluation_source_with_explicit_external_bindings",
+      "stored_run_binding": null,
+      "byte_identical": true
+    },
+    {
+      "path": "core/evaluation/core_test.py",
+      "research_source": "experiments/ott_difraud_core_execution_20261010/runtime_repair_r1/test_entry/core_test.py",
+      "sha256": "d525ec76c9014dec62ff02c65d0ec8577e04886999df3d05b0d5b41a3aa809fa",
+      "bytes": 40132,
+      "role": "historical_evaluation_source_with_explicit_external_bindings",
+      "stored_run_binding": null,
+      "byte_identical": true
+    },
+    {
+      "path": "core/evaluation/frozen_diagnostics.py",
+      "research_source": "experiments/ott_difraud_core_execution_20261010/runtime_repair_r1/test_entry/frozen_diagnostics.py",
+      "sha256": "9ae87051a02e7abccc05615cfc642b7a73b2a85c491d9715e29ac6f2854a644f",
+      "bytes": 7075,
+      "role": "historical_evaluation_source_with_explicit_external_bindings",
+      "stored_run_binding": null,
+      "byte_identical": true
+    }
+  ]
+}
